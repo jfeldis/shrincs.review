@@ -1,1 +1,0 @@
-p2sh: P2SH wrapping a 32-byte witness program of version 0..16: 17 cases, 0 where it is not accepted with the redeem script or accepted without it; a P2SH of a non-witness redeem script accepted: 0

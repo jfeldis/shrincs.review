@@ -1,5 +1,0 @@
-BIP341 even list reproduced: True 41
-waystone list size 91 my set size 92
-in my set, not in L264 list: ['0x6c']
-in L264 list, not in my set: []
-BIP341 list unaffected by 0x6c: True (0x6d valid first -> True )

@@ -1,4 +1,0 @@
-# run2.sh: the in-tree exhaustive tests on the pin (tests_exhaustive.c built with the Makefile's WARN flags, -DVERIFY, orders 7, 17, 61, then run), run 2 tree
-tests_exhaustive order 7 (VERIFY): build 0, run exit 0 (EXHAUSTIVE_TEST_ORDER=7 ALL PASSED.)
-tests_exhaustive order 17 (VERIFY): build 0, run exit 0 (EXHAUSTIVE_TEST_ORDER=17 ALL PASSED.)
-tests_exhaustive order 61 (VERIFY): build 0, run exit 0 (EXHAUSTIVE_TEST_ORDER=61 ALL PASSED.)

@@ -1,3 +1,0 @@
-fixture reproduction steps
-step 1: restore
-step 2: sign twice

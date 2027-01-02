@@ -1,6 +1,0 @@
-  [minus] giant 32768/16777216 (192s)
-  [minus] giant 65536/16777216 (192s)
-  [minus] giant 98304/16777216 (192s)
-  [... 515 giant-step progress lines omitted; all present in the run that produced them ...]
-  [minus] giant 16777216/16777216 (432s)
-[minus] RESULT: no order <= 2^48; i.e. ord(P_minus) > 2^48   [432s]

@@ -1,7 +1,0 @@
-d            = 0x123456789abcdef
-s            = 0x22193039ae73465
-d_recovered  = 0x123456789abcdef
-identity_ok  = True
-k2           = 0x12d830d7df61ddb4
-d2_recovered = 0x123456789abcdef
-seed_case_ok = True

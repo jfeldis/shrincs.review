@@ -1,8 +1,0 @@
-# variants.sh
-== 9x58, normal build, magnitudes 1..40: exit 0
-  sqr: magnitudes 1..40 run; right for 8 of them; first wrong at magnitude 9; wrong at 9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40
-  mul: magnitudes 1..40 run; right for 8 of them; first wrong at magnitude 9; wrong at 9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40
-== 21x25, random limbs within magnitude 8: sqr: 3000 inputs; 3000 right, 0 wrong
-== 9x58, random limbs within magnitude 8: sqr: 3000 inputs; 3000 right, 0 wrong
-== 21x25 mul(r, a, a), normal build: exit 0; mul: magnitudes 1..8 run; right for 8 of them; first wrong at magnitude none; wrong at none 
-== 21x25 mul(r, a, a), VERIFY build: exit 134;  SRC/p521/src/field_impl.h:262: test condition failed: a != b

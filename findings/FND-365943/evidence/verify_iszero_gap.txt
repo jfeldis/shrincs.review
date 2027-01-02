@@ -1,8 +1,0 @@
-commit: bf18de6ecbe984779609e940abcda8617a58854f
-field test files: SecP128R1FieldTest.java, SecP256R1FieldTest.java, SecP384R1FieldTest.java
-SecP521R1FieldTest.java present: false
-direct SecP521R1Field.isZero references in test Java: 0
-SecP521R1FieldTest references in test Java: 0
-isZero(P): 0
-isZero(new int[17]): 1
-Java sources were read but not executed; the result uses the Nat.equalToZero word model.

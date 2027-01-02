@@ -1,5 +1,0 @@
-Compiler: avr-gcc (GCC) 14.2.0
-atmega2560 -O1 | br(norm/n0/nw)=2/3/0 | NORM: cyc=11564..11564(sp=0),ins=8926..8928(sp=2),tr=4/6 | N0: cyc=6121..6121(sp=0),ins=4768..4770(sp=2),tr=5/6 | NWEAK: cyc=6409..6409(sp=0),ins=4818..4818(sp=0),tr=1/6
-atmega2560 -O2 | br(norm/n0/nw)=2/3/0 | NORM: cyc=10751..10751(sp=0),ins=8422..8424(sp=2),tr=4/6 | N0: cyc=5630..5630(sp=0),ins=4421..4423(sp=2),tr=5/6 | NWEAK: cyc=6214..6214(sp=0),ins=4672..4672(sp=0),tr=1/6
-atmega2560 -O3 | br(norm/n0/nw)=2/3/0 | NORM: cyc=10624..10624(sp=0),ins=8372..8374(sp=2),tr=4/6 | N0: cyc=5950..5950(sp=0),ins=4608..4610(sp=2),tr=5/6 | NWEAK: cyc=5887..5887(sp=0),ins=4483..4483(sp=0),tr=1/6
-atmega2560 -Os | br(norm/n0/nw)=2/3/0 | NORM: cyc=11777..11777(sp=0),ins=8992..8994(sp=2),tr=4/6 | N0: cyc=6029..6029(sp=0),ins=4660..4662(sp=2),tr=5/6 | NWEAK: cyc=6574..6574(sp=0),ins=4854..4854(sp=0),tr=1/6

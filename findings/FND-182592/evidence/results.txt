@@ -1,3 +1,0 @@
-offset 0 before_arg_check_0 False adaptor_fully_zeroed True after_arg_check_0 True
-offset 136 before_arg_check_0 False adaptor_fully_zeroed True after_arg_check_0 True
-=> after the clear pubkey_load hits ARG_CHECK(0) (default abort; returning callback yields 0)

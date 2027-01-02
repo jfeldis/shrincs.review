@@ -1,4 +1,0 @@
-ROOT_OF_UNITY == p-1: True nonzero: True
-ROOT_OF_UNITY_INV == ROOT_OF_UNITY: True
-TWO_INV == 2^520: True 2*TWO_INV mod p == 1: True
-gcd(0,p) == p (so 0 has no inverse): True

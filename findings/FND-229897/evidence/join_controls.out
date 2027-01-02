@@ -1,7 +1,0 @@
-join, sound: got (0, 0, 0), expected (0, 0, 0)
-join, a given hash changed: got (0, 0, 1), expected (0, 0, 1)
-join, a given constant checked later: got (0, 0, 1), expected (0, 0, 1)
-join, a name with two statements: got (1, 0, 0), expected (1, 0, 0)
-join, an import without a record: got (0, 1, 0), expected (0, 1, 0)
-join controls as expected: 5 of 5
-exit=0

@@ -1,6 +1,0 @@
-offset 0 magic_intact False pk_y_zero True second_pk_y_zero False load_magic_arg_check True load_point_arg_check True load_succeeds_like_268 False
-offset 1 magic_intact False pk_y_zero True second_pk_y_zero False load_magic_arg_check True load_point_arg_check True load_succeeds_like_268 False
-offset 4 magic_intact True pk_y_zero True second_pk_y_zero False load_magic_arg_check False load_point_arg_check True load_succeeds_like_268 False
-offset 5 magic_intact True pk_y_zero True second_pk_y_zero False load_magic_arg_check False load_point_arg_check True load_succeeds_like_268 False
-offset 136 magic_intact True pk_y_zero False second_pk_y_zero True load_magic_arg_check False load_point_arg_check True load_succeeds_like_268 False
-offset 268 magic_intact True pk_y_zero False second_pk_y_zero False load_magic_arg_check False load_point_arg_check False load_succeeds_like_268 True

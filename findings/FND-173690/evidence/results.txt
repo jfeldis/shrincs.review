@@ -1,6 +1,0 @@
-Compiler: h8300-hms-gcc (GCC) 3.4.6
--mh -mint32 -O1    | cmp+bne(tget/egen)=2/1 | TGET: uniq_tr=16/16 rec_16=True idx0=12132 idx1..15=12134..12134 (sp=2) | CMOV: uniq_tr=1/2 377..377 (sp=0)
--mh -mint32 -O2    | cmp+bne(tget/egen)=2/1 | TGET: uniq_tr=16/16 rec_16=True idx0=12019 idx1..15=12021..12021 (sp=2) | CMOV: uniq_tr=1/2 376..376 (sp=0)
--mh -mint32 -O3    | cmp+bne(tget/egen)=2/1 | TGET: uniq_tr=16/16 rec_16=True idx0=12004 idx1..15=12006..12006 (sp=2) | CMOV: uniq_tr=1/2 376..376 (sp=0)
--mh -mint32 -Os    | cmp+bne(tget/egen)=2/1 | TGET: uniq_tr=16/16 rec_16=True idx0=13269 idx1..15=13271..13271 (sp=2) | CMOV: uniq_tr=1/2 376..376 (sp=0)
--ms -mint32 -O2    | cmp+bne(tget/egen)=2/1 | TGET: uniq_tr=16/16 rec_16=True idx0=11342 idx1..15=11344..11344 (sp=2) | CMOV: uniq_tr=1/2 353..353 (sp=0)

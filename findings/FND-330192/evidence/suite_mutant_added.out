@@ -1,6 +1,0 @@
-Running 7 test cases...
-./test/p2mr_tests.cpp(254): [1;31;49merror: in "p2mr_tests/shrincs_signature_cache_entry_size": check entry_164 != entry_228 has failed[0;39;49m
-./test/p2mr_tests.cpp(266): [1;31;49merror: in "p2mr_tests/shrincs_signature_cache_entry_size": check entry_32 != entry_164_b has failed[0;39;49m
-
-[1;31;49m*** 2 failures are detected in the test module "Bitcoin Core Test Suite"
-[0;39;49m

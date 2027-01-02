@@ -1,9 +1,0 @@
-inverse k#0: helper calls 7740, helper insns 141457, carries 2137
-inverse k#1: helper calls 7740, helper insns 141899, carries 2579
-inverse k#2: helper calls 7740, helper insns 142135, carries 2815
-inverse k#3: helper calls 7740, helper insns 141936, carries 2616
-inverse k#4: helper calls 7740, helper insns 141893, carries 2573
-p521_scalar_inverse over 200 random scalars: 7740 __umulsidi3 calls each; helper insns 141457..142250 (spread 793); carries 2137..2930
-p521_scalar_mul over 200 random pairs: 604 __umulsidi3 calls each; helper insns 10964..11073 (spread 109)
-inverse checks failed: 0
-exit=0

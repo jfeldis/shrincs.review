@@ -1,5 +1,0 @@
-Compiler: avr-gcc (GCC) 14.2.0
-atmega2560 -O1 | branch@37c (brne	.+2) | TGET(16): cyc=44335..44337 (sp=2), insns=28931..28932 (sp=1), uniq_traces=16/16, uniq_brmasks=16/16 | CMOV(2): cyc=1386..1386 (sp=0), uniq_traces=1/2
-atmega2560 -O2 | branch@212 (breq	.+2) | TGET(16): cyc=44232..44232 (sp=0), insns=28868..28869 (sp=1), uniq_traces=16/16, uniq_brmasks=16/16 | CMOV(2): cyc=1424..1424 (sp=0), uniq_traces=1/2
-atmega2560 -O3 | branch@208 (breq	.+2) | TGET(16): cyc=51240..51240 (sp=0), insns=32827..32828 (sp=1), uniq_traces=16/16, uniq_brmasks=16/16 | CMOV(2): cyc=1424..1424 (sp=0), uniq_traces=1/2
-atmega2560 -Os | branch@2aa (breq	.+2) | TGET(16): cyc=48741..48741 (sp=0), insns=31925..31926 (sp=1), uniq_traces=16/16, uniq_brmasks=16/16 | CMOV(2): cyc=1511..1511 (sp=0), uniq_traces=1/2

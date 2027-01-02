@@ -1,8 +1,0 @@
---- rust/src/words.rs
-+++ rust/src/words.rs
-@@ -104 +104 @@
--        ($($code:ident)*) => { $(const $code: Code = crate::machine::$code.pow(4);)* };
-+        ($($code:ident)*) => { $(const $code: Code = (crate::machine::$code + 2).pow(4);)* };
-@@ -114 +114 @@
--        match opaque((op & 255).pow(4)) {
-+        match opaque(((op & 255) + 2).pow(4)) {

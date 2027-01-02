@@ -1,9 +1,0 @@
-pin {'mutants': 1000000, 'inputs interact': 0, 'accepted': 18528, 'unauthorized': 0, 'malleated': 0, 'chain split': 0}
-accepted validations with a repeated outpoint: 0, transactions: 0
-mutant {'mutants': 1000000, 'inputs interact': 0, 'accepted': 18548, 'unauthorized': 0, 'malleated': 0, 'chain split': 0}
-accepted validations with a repeated outpoint: 40, transactions: 20
-  inputs 3, repeated at [1, 2], checks passed (key prefix, input, type, codesep): [('85c9', 1, '0x92', 4294967295), ('85c9', 2, '0x92', 4294967295)]
-  inputs 4, repeated at [2, 3], checks passed (key prefix, input, type, codesep): [('85c9', 0, '0xa3', 4294967295), ('85c9', 0, '0x93', 2), ('f5b1', 1, '0x83', 4294967295), ('1bcc', 2, '0x93', 4294967295), ('1bcc', 3, '0x93', 4294967295)]
-  inputs 5, repeated at [1, 2, 3, 4], checks passed (key prefix, input, type, codesep): [('85c9', 0, '0x92', 4294967295), ('85c9', 2, '0x82', 4294967295), ('85c9', 4, '0x82', 4294967295)]
-  inputs 8, repeated at [4, 5, 6, 7], checks passed (key prefix, input, type, codesep): [('85c9', 0, '0x82', 4294967295), ('f5b1', 1, '0x82', 4294967295), ('8e39', 2, '0x82', 4294967295), ('1bcc', 3, '0x92', 4294967295), ('85c9', 4, '0x92', 4294967295), ('1bcc', 5, '0xa2', 4294967295), ('1bcc', 5, '0x92', 2), ('85c9', 6, '0x92', 4294967295), ('1bcc', 7, '0xa2', 4294967295), ('1bcc', 7, '0x92', 2)]
-  inputs 2, repeated at [0, 1], checks passed (key prefix, input, type, codesep): []

@@ -1,9 +1,0 @@
-rows 64 valid 34; strict model reproduces all 64 expected results (0 mismatches)
-reduce_r_raw accepts invalid rows: []
-reduce_r_canon_hash accepts invalid rows: []
-reduce_key accepts invalid rows: []
-row_r: strict False reduce_r_raw True
-row_canon: strict False reduce_r_canon_hash True
-row_key: strict False reduce_key True
-lift(1) on curve: True; lift(0) on curve: True (pubkey_validity L57-59 catches blanket key reduction)
-valid rows mutated r->r+p accepted by canonical-hash reducer and rejected by strict: 34/34

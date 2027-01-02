@@ -1,4 +1,0 @@
-ternary [a,b,c] | collect=ok(3) | root=ValueError(not binary: 3 children) | walk=AssertionError()
-unary [a] | collect=ok(1) | root=ValueError(not binary: 1 children) | walk=AssertionError()
-empty [] | collect=ok(0) | root=ValueError(not binary: 0 children) | walk=AssertionError()
-depth-129 chain | collect=ok(130) | root=ValueError(too deep) | walk=ok(130)

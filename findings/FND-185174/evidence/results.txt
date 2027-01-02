@@ -1,7 +1,0 @@
-secnonce output placed at the pubkey address:
-  before: x[0]=01 y[0]=02
-  after 317-byte output clear: x all zero=True y all zero=True -> p521_impl.h L266 fe_is_zero(y)=True -> L267 ARG_CHECK(0) fails
-pubnonce output placed at the pubkey address:
-  before: x[0]=01 y[0]=02
-  after 268-byte output clear: x all zero=True y all zero=True -> p521_impl.h L266 fe_is_zero(y)=True -> L267 ARG_CHECK(0) fails
-sizeof secnonce = 317 and pubnonce = 268 both cover the 132-byte pubkey at offset 0

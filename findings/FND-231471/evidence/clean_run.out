@@ -1,9 +1,0 @@
-pinned bitcoind-tests/tests/test_desc.rs mentions lift: 0
-== baseline
-test result: ok. 137 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.24s
-test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
-== mutant: Policy::Trivial -> Policy::Unsatisfiable in Mr::lift (src/descriptor/mr.rs:1127)
-1126:                        .map(|_| Arc::new(Policy::Unsatisfiable))
-test result: ok. 137 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.24s
-test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
-exit=0

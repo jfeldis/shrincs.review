@@ -1,5 +1,0 @@
-P-521 Wycheproof ASN.1 DER signature byte-length counts at anthropics/crypto-notes commit a9d52cd52f439085d5bcb306a8c318cd258878e9
-ecdsa_secp521r1_sha512_test.json.gz: tests=542 counts_127_to_132={127: 0, 128: 0, 129: 0, 130: 0, 131: 0, 132: 0} max_below_129=105(3) min_above_128=135(8)
-ecdsa_secp521r1_sha3_512_test.json.gz: tests=534 counts_127_to_132={127: 0, 128: 0, 129: 0, 130: 0, 131: 0, 132: 0} max_below_129=105(1) min_above_128=136(10)
-ecdsa_secp521r1_shake256_test.json.gz: tests=536 counts_127_to_132={127: 0, 128: 0, 129: 0, 130: 0, 131: 0, 132: 0} max_below_129=105(1) min_above_128=136(1)
-P-521 p1363 files are fixed 132-byte raw signatures, not DER.

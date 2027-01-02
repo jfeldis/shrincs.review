@@ -1,6 +1,0 @@
-# Reach: the lines no 0xc2 row guards (interpreter.cpp L741-757), driven with real inputs by probe.cpp in leaf 0xc2 and compared with the rule and with leaf 0xc0
-limits: swept argument size=0..6000 (all-zero, 0x01 first, 0x01 last, 0x80 last) and one-byte value=0..255, OP_IF and OP_NOTIF in 0xc2: 48514 cases, 0 differ from the rule; 4674 of them also run in 0xc0 (size <= 520): 0 differ from 0xc2
-fuzz: 200000 cases of one OP_IF or OP_NOTIF with random arguments of size 0..6000, 0 differ from the rule, 0 of 154237 differ from 0xc0; 50000 nested branch scripts of depth 1..5 with arguments empty, 0x01, 0x02 or 0x0100 (31038 of them fail): 0 end differently in 0xc2 and 0xc0
-# probe.cpp with src/script/interpreter.cpp and src/script/script.cpp compiled from the pin under AddressSanitizer and UndefinedBehaviorSanitizer (-fno-sanitize-recover=all)
-limits: swept argument size=0..6000 (all-zero, 0x01 first, 0x01 last, 0x80 last) and one-byte value=0..255, OP_IF and OP_NOTIF in 0xc2: 48514 cases, 0 differ from the rule; 4674 of them also run in 0xc0 (size <= 520): 0 differ from 0xc2
-fuzz: 200000 cases of one OP_IF or OP_NOTIF with random arguments of size 0..6000, 0 differ from the rule, 0 of 154237 differ from 0xc0; 50000 nested branch scripts of depth 1..5 with arguments empty, 0x01, 0x02 or 0x0100 (31038 of them fail): 0 end differently in 0xc2 and 0xc0

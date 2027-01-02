@@ -1,8 +1,0 @@
-# IsSegWitOutput body, the utxoupdatepsbt gate and the utxoupdatepsbt rows of rpc_psbt.py: upstream Bitcoin Core releases and the pin d8b78453
-upstream v28.0 (1101837461): IsSegWitOutput body 1a81c3333a282ff3cdd7923906dd76791d7b7d6f; gate lines 1; rpc_psbt.py lines naming utxoupdatepsbt 2, of them with a Taproot input (line-level search) 0
-upstream v29.0 (f490f5562d): IsSegWitOutput body 1a81c3333a282ff3cdd7923906dd76791d7b7d6f; gate lines 1; rpc_psbt.py lines naming utxoupdatepsbt 2, of them with a Taproot input (line-level search) 0
-upstream v30.0 (d0f6d9953a): IsSegWitOutput body 1a81c3333a282ff3cdd7923906dd76791d7b7d6f; gate lines 1; rpc_psbt.py lines naming utxoupdatepsbt 2, of them with a Taproot input (line-level search) 0
-upstream v31.0 (6574cb4086): IsSegWitOutput body 1a81c3333a282ff3cdd7923906dd76791d7b7d6f; gate lines 1; rpc_psbt.py lines naming utxoupdatepsbt 4, of them with a Taproot input (line-level search) 0
-upstream v32.2 (361336edc5): IsSegWitOutput body 1a81c3333a282ff3cdd7923906dd76791d7b7d6f; gate lines 1; rpc_psbt.py lines naming utxoupdatepsbt 5, of them with a Taproot input (line-level search) 0
-upstream HEAD (f53ba7ee78): IsSegWitOutput body 1a81c3333a282ff3cdd7923906dd76791d7b7d6f; gate lines 1; rpc_psbt.py lines naming utxoupdatepsbt 5, of them with a Taproot input (line-level search) 0
-pin d8b78453: IsSegWitOutput body 1a81c3333a282ff3cdd7923906dd76791d7b7d6f; gate lines 1; rpc_psbt.py lines naming utxoupdatepsbt 5; P2MR tests naming utxoupdatepsbt or witness_utxo 0

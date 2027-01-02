@@ -1,9 +1,0 @@
-stage1 schoolbook: 81 calls (9x9 e*sk); tail 75 = reduction (45 h0*nc + 25 h1*nc + 5 set_b66_wide)
-sig 0: T=269,424 | W_sk=9,621 | X=1,865 | resid=22,972 | resid-2*W_sk=3,730
-sig 1: T=276,148 | W_sk=9,621 | X=5,200 | resid=29,642 | resid-2*W_sk=10,400
-sig 2: T=274,540 | W_sk=9,621 | X=1,660 | resid=22,562 | resid-2*W_sk=3,320
-sig 3: T=280,918 | W_sk=9,621 | X=4,795 | resid=28,832 | resid-2*W_sk=9,590
-sig 4: T=274,916 | W_sk=9,621 | X=1,875 | resid=22,992 | resid-2*W_sk=3,750
-sig 5: T=280,260 | W_sk=9,621 | X=5,070 | resid=29,382 | resid-2*W_sk=10,140
-
-W_sk = 9,621 constant across sigs (same key); max 22032 -> log2 = 14.43 bits

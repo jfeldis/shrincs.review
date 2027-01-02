@@ -1,7 +1,0 @@
-prefix_bytes: 64
-PK.seed midstate: 5ea42b4018d7340aa162f97913f9d80fd85f18ede5efed81c269f53870f6e2ee
-hashlib control: 7e1cf351608c11c523efc92b23ff07042ad0c71ed709b20989bcb517d6895e7c
-continued expected: 7e1cf351608c11c523efc92b23ff07042ad0c71ed709b20989bcb517d6895e7c
-same block from IV: 0e814ab01f28e23e2b74c0a3424374612174b71bd4b0aa86324afa4d6971c411
-continued equals control: True
-IV output differs: True

@@ -1,4 +1,0 @@
-pq_script_assets.json entry 75 failure control c2 leaf 000000ae not in a branch | c2/multisig: OP_CHECKMULTISIG is disabled
-pq_script_assets.json script-path leaves: 165 unparseable: 0
-test-vectors.json entry 75 failure control c2 leaf 000000ae not in a branch | c2/multisig: OP_CHECKMULTISIG is disabled
-test-vectors.json script-path leaves: 200 unparseable: 0

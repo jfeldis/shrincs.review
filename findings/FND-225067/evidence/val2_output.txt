@@ -1,1 +1,0 @@
-mul hits (inner-order mask bits x0,x1,x2,x3,lo*hi,hi*lo ; site swap): [('010001', 0), ('110101', 1)]

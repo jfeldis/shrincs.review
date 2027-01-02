@@ -1,5 +1,0 @@
-warmup secs 20.35
-input 0 secs 18.97 br_exec 17776363 taken 12924897 sites 12 inf 0
-input 1 secs 19.52 br_exec 17772329 taken 12941045 sites 12 inf 0
-input 2 secs 20.73 br_exec 17791897 taken 12946870 sites 12 inf 0
-varying [('0x109728', [8875797, 8873780, 8883564], [4331496, 4349661, 4345702]), ('0x109738', [8875797, 8873780, 8883564], [8569413, 8567396, 8577180])] total 2

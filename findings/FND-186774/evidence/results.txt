@@ -1,4 +1,0 @@
-total_len=139 lenR=66 lenS=66 hdr_len=3
-overlap: DER[0:8]=3081880242010000 *outputlen=0x0000014202888130 vs 139
-  -> return 1 with correct DER bytes but a corrupted reported length
-disjoint control: *outputlen=139 (unchanged)

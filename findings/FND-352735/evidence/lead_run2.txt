@@ -1,5 +1,0 @@
-# lead.sh, run 2 on a fresh copy of the pinned tree (identical to run 1)
-upstream src/field.h blob 46069e0bf616c62cb57f191d9b7c0e5c6d5c489e: in UPSTREAM.md 1 time(s)
-p521/src/field.h against upstream field.h: declared 34 and 32, in both 29; commented above the declaration: upstream 29, port 0 of those 29 (port, all its own: 0 of 34)
-  commented upstream, bare in the port (29): fe_add, fe_add_int, fe_clear, fe_cmov, fe_cmp_var, fe_equal, fe_from_storage, fe_get_bounds, fe_half, fe_inv, fe_inv_var, fe_is_odd, fe_is_square_var, fe_is_zero, fe_mul, fe_mul_int_unchecked, fe_negate_unchecked, fe_normalize, fe_normalize_var, fe_normalize_weak, fe_normalizes_to_zero, fe_normalizes_to_zero_var, fe_set_int_unchecked, fe_sqr, fe_sqrt, fe_storage_cmov, fe_to_storage, fe_verify, fe_verify_magnitude
-magnitude words in the port's field.h: 5; in upstream's: 36

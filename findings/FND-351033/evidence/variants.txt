@@ -1,6 +1,0 @@
-# variants.sh
-p521/src/ecmult.h against upstream ecmult.h: declared 2 and 2, in both 2; commented above the declaration: upstream 2, port 2 of those 2 (port, all its own: 2 of 2)
-p521/src/ecmult_gen.h against upstream ecmult_gen.h: declared 5 and 5, in both 3; commented above the declaration: upstream 0, port 0 of those 3 (port, all its own: 0 of 5)
-p521/src/ecmult_const.h against upstream ecmult_const.h: declared 1 and 2, in both 0; commented above the declaration: upstream 0, port 0 of those 0 (port, all its own: 1 of 1)
-p521/src/field.h against upstream field.h: declared 34 and 32, in both 29; commented above the declaration: upstream 29, port 0 of those 29 (port, all its own: 0 of 34)
-  commented upstream, bare in the port (29): fe_add, fe_add_int, fe_clear, fe_cmov, fe_cmp_var, fe_equal, fe_from_storage, fe_get_bounds, fe_half, fe_inv, fe_inv_var, fe_is_odd, fe_is_square_var, fe_is_zero, fe_mul, fe_mul_int_unchecked, fe_negate_unchecked, fe_normalize, fe_normalize_var, fe_normalize_weak, fe_normalizes_to_zero, fe_normalizes_to_zero_var, fe_set_int_unchecked, fe_sqr, fe_sqrt, fe_storage_cmov, fe_to_storage, fe_verify, fe_verify_magnitude

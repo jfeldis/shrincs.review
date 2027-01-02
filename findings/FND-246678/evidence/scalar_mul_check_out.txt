@@ -1,8 +1,0 @@
-part1: (n-1)^2 -> 1, x*0 -> 0, 2000 a*a^-1 -> 1, a*(n-a) and random products exact
-part1: max m2 seen = 2^521.068470, n = 2^521.000000, 2n = 2^522.000000, m2 < 2n: True
-part1: analytic m2 < 2^521 + 2^518 < 2n holds, so one conditional subtraction suffices; d[8] <= 0x1ff on every output
-part2: Schnorr s = e*sk, rA rule: 4244-4316 (spread 72) | rB rule: 4392-4432 (spread 40)
-part2: tweak_mul key*tweak, rA rule: 4280-4280 (spread 0) | rB rule: 4320-4412 (spread 92)
-part2: rA rule, reduction calls L308+L320 distinct costs over 300 secrets: 1 (constant)
-part2: bit-520 pair, sk as b at L296, rA rule: mullw+mulhwu delta 36, mullw-only delta 18
-part2: bit-520 pair, key as a at L296, rB rule: mullw+mulhwu delta 36, mullw-only delta 18

@@ -1,7 +1,0 @@
-suites: 140
-== M1: 140 suites run, 0 failed:
--- M1 against one harness case (no threads):
-test_bitcoin: script/sign.cpp:726: bool SignStep(const SigningProvider &, const BaseSignatureCreator &, const CScript &, std::vector<valtype> &, TxoutType &, SigVersion, SignatureData &): Assertion `false' failed.
-unknown location(0): fatal error: in "review_p2mr_sign_tests/question_wrapped_vs_native": signal: SIGABRT (application abort requested)
-== M2: 140 suites run, 0 failed:
-== restored and rebuilt

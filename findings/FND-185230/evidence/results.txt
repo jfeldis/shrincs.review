@@ -1,7 +1,0 @@
-secnonce output placed at the keypair address:
-  before: secret[0]=01 x[0]=02 y[0]=03
-  after 317-byte output clear: keypair all zero=True y all zero=True -> p521_impl.h L266 fe_is_zero(y)=True -> L267 ARG_CHECK(0) fails
-pubnonce output placed at the keypair address:
-  before: secret[0]=01 x[0]=02 y[0]=03
-  after 268-byte output clear: keypair all zero=True y all zero=True -> p521_impl.h L266 fe_is_zero(y)=True -> L267 ARG_CHECK(0) fails
-sizeof secnonce = 317 and pubnonce = 268 both cover the 198-byte keypair at offset 0

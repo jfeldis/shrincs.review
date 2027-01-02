@@ -1,7 +1,0 @@
-session bytes: 398
-clear range: [0, 397)
-msg range [0, 31) fully zeroed: True
-remaining nonzero msg bytes: 0
-shifted msg range [366, 397) fully zeroed: True
-any msg fully inside session and msglen <= 398 is cleared: True
-keyagg_cache bytes: 398

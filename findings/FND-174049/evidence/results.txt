@@ -1,7 +1,0 @@
-Compiler: avr-gcc (GCC) 14.2.0
-at90usb162  -O1 | __muldi3=True  __umulsidi3=False | MUL(nz 11): 722994..810186 (sp=87192, uniq=8/11, 0=722826) | SQR(nz 11): 393122..439114 (sp=45992, uniq=10/11, 0=392954) | CMOV: 1384..1384 (sp=0)
-at90usb162  -O2 | __muldi3=True  __umulsidi3=False | MUL(nz 11): 714378..801570 (sp=87192, uniq=8/11, 0=714210) | SQR(nz 11): 383576..429568 (sp=45992, uniq=10/11, 0=383408) | CMOV: 1423..1423 (sp=0)
-at90usb162  -O3 | __muldi3=True  __umulsidi3=False | MUL(nz 11): 706129..793321 (sp=87192, uniq=8/11, 0=705961) | SQR(nz 11): 387386..433490 (sp=46104, uniq=10/11, 0=387370) | CMOV: 1423..1423 (sp=0)
-at90usb162  -Os | __muldi3=True  __umulsidi3=False | MUL(nz 11): 738264..784256 (sp=45992, uniq=10/11, 0=738096) | SQR(nz 11): 390713..435985 (sp=45272, uniq=10/11, 0=390545) | CMOV: 1086..1086 (sp=0)
-atmega2560  -O2 | __muldi3=False __umulsidi3=True  | MUL(nz 11): 146604..146624 (sp=20, uniq=5/11, 0=146604) | SQR(nz 11): 82964..82965 (sp=1, uniq=2/11, 0=82964) | CMOV: 1424..1424 (sp=0)
-atmega2560  -Os | __muldi3=False __umulsidi3=True  | MUL(nz 11): 151444..151464 (sp=20, uniq=5/11, 0=151444) | SQR(nz 11): 91273..91274 (sp=1, uniq=2/11, 0=91273) | CMOV: 1087..1087 (sp=0)

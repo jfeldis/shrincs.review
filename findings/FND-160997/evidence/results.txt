@@ -1,9 +1,0 @@
-P-521 curve and order constants verified
-valid signature: recid=0 (R.y even), s top byte 0x01, s < n: True
-r bytes: 00433c219024277e... s bytes: 01eaa7e8031f52b3...
-recover(r, s, 0, m) == Q: True
-after L133 clear at pubkey = sig->data + 67:
-  r unchanged: True  s2 == 2^520: True  recid2: 0
-  L136 recid in 0..3: True  L138 recover succeeds: True  Q2 != Q: True
-  L139 returns 1 with recovered pubkey Q2 instead of Q: True
-shifted start offsets 67..132 that keep r,s canonical and recover successfully: 66 of 66

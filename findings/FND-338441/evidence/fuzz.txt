@@ -1,1 +1,0 @@
-fuzz: 300000 random scripts (half shaped like witness programs with random version, push length and size), 0 differ from the BIP141 model, 69907 accepted

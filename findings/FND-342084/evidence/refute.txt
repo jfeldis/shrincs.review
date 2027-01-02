@@ -1,8 +1,0 @@
-# Refute: the same header first where its bare #else is the right branch (-DUSE_FORCE_WIDEMUL_INT64; i686 and armhf), next to the default 64-bit build, run 2
-E7-first-werror: exit 1; errors 36, warnings 0 (excess initializers: 36, conflicting types: 0, overflow: 0)
-E7-control-werror: exit 0; errors 0, warnings 0 (excess initializers: 0, conflicting types: 0, overflow: 0)
-E7-int64-first: exit 0; errors 0, warnings 0 (excess initializers: 0, conflicting types: 0, overflow: 0)
-X-i686-linux-gnu-gcc-E7-first: exit 0; errors 0, warnings 0 (excess initializers: 0, conflicting types: 0, overflow: 0)
-X-i686-linux-gnu-gcc-E7-control: exit 0; errors 0, warnings 0 (excess initializers: 0, conflicting types: 0, overflow: 0)
-X-arm-linux-gnueabihf-gcc-E7-first: exit 0; errors 0, warnings 0 (excess initializers: 0, conflicting types: 0, overflow: 0)
-X-arm-linux-gnueabihf-gcc-E7-control: exit 0; errors 0, warnings 0 (excess initializers: 0, conflicting types: 0, overflow: 0)

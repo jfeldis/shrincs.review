@@ -1,6 +1,0 @@
-bufsize=100 len=0xffffffba (SIZE_MAX-69): (bufsize+len) mod 2^32 = 30 (< 128? YES - SKIPPED!)
-  flushed_buf=0, direct_blocks=33554431, trailing_len=58, final write=[buf+100 .. buf+158) (buf size=128 -> OOB=30 bytes)
-bufsize=127 len=0xffffffff (SIZE_MAX-0): (bufsize+len) mod 2^32 = 126 (< 128? YES - SKIPPED!)
-  flushed_buf=0, direct_blocks=33554431, trailing_len=127, final write=[buf+127 .. buf+254) (buf size=128 -> OOB=126 bytes)
-bufsize=1 len=0xffffffff (SIZE_MAX-0): (bufsize+len) mod 2^32 = 0 (< 128? YES - SKIPPED!)
-  flushed_buf=0, direct_blocks=33554431, trailing_len=127, final write=[buf+1 .. buf+128) (buf size=128 -> OOB=0 bytes)

@@ -1,8 +1,0 @@
-before: get = 2
-Speculation_Store_Bypass:	vulnerable
-fastp_store_bypass(0) returned 0 (0 = success); after: get = 2
-Speculation_Store_Bypass:	vulnerable
-fastp_store_bypass(1) returned 0; after: get = 2
-Speculation_Store_Bypass:	vulnerable
-Vulnerable
-7.0.14-linuxkit

@@ -1,6 +1,0 @@
-range  check only at depth 1     : caught by 6 rows ['verify.csv:73', 'verify.csv:74', 'verify.csv:75', 'verify.csv:76', 'verify.csv:77', 'verify.csv:140']
-range  check only below depth 64 : caught by 0 rows []
-sum    check only at depth 1     : caught by 2 rows ['verify.csv:137', 'verify.csv:138']
-sum    check only below depth 64 : caught by 1 rows ['verify.csv:138']
-root   check only at depth 1     : caught by 0 rows []
-root   check only below depth 64 : caught by 0 rows []

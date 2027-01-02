@@ -1,9 +1,0 @@
-setup=1
-disjoint, point NULL: ret=1 correct=1
-out==sig+66, point NULL: ret=1 equals_t=0
-out==sig+66, point given: ret=0
-out==presig+66, point NULL: ret=1 equals_t=0
-disjoint, s=0xff..: ret=0
-out==sig+66, s=0xff.., point NULL: ret=1
-disjoint, arbitrary non-signature bytes with equal R halves, point NULL: ret=1
-illegal callbacks=0

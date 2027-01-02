@@ -1,9 +1,0 @@
-Compiler: or1k-elf-gcc (GCC 14.2.0-19 Debian 1.0.10+b1) 14.2.0
-QEMU:     qemu-or1k version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
-default -O1     | tget: sfeq=1 cmov=0 uniq_tr=16/16 rec_16=True insns=8080..8082 | egen: sfeq=4 cmov=0 uniq_tr=4/4 comb88_rec=88/88 insns=22456013..22456190 | cmov_ctrl: uniq_tr=1/2 insns=211..211
-default -O2     | tget: sfeq=1 cmov=0 uniq_tr=16/16 rec_16=True insns=7867..7868 | egen: sfeq=4 cmov=0 uniq_tr=4/4 comb88_rec=88/88 insns=21923019..21923296 | cmov_ctrl: uniq_tr=1/2 insns=215..215
-default -O3     | tget: sfeq=1 cmov=0 uniq_tr=16/16 rec_16=True insns=7153..7154 | egen: sfeq=6 cmov=0 uniq_tr=4/4 comb88_rec=88/88 insns=21320537..21320811 | cmov_ctrl: uniq_tr=1/2 insns=215..215
-default -Os     | tget: sfeq=1 cmov=0 uniq_tr=16/16 rec_16=True insns=9448..9449 | egen: sfeq=4 cmov=0 uniq_tr=4/4 comb88_rec=88/88 insns=24518688..24518965 | cmov_ctrl: uniq_tr=1/2 insns=241..241
-default -Oz     | tget: sfeq=1 cmov=0 uniq_tr=16/16 rec_16=True insns=9448..9449 | egen: sfeq=4 cmov=0 uniq_tr=4/4 comb88_rec=88/88 insns=24518688..24518965 | cmov_ctrl: uniq_tr=1/2 insns=241..241
--mcmov -O2      | tget: sfeq=1 cmov=1 uniq_tr= 1/16 rec_16=False insns=7853..7853 | egen: sfeq=4 cmov=2 uniq_tr=1/4 comb88_rec=0/88 insns=21644080..21644080 | cmov_ctrl: uniq_tr=1/2 insns=215..215
--mcmov -Os      | tget: sfeq=1 cmov=1 uniq_tr= 1/16 rec_16=False insns=9434..9434 | egen: sfeq=4 cmov=1 uniq_tr=1/4 comb88_rec=0/88 insns=24244546..24244546 | cmov_ctrl: uniq_tr=1/2 insns=241..241

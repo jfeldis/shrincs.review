@@ -1,5 +1,0 @@
-=== the same three cases with the malformed option, started four ways, five times each ===
-    (the status and the seconds it took; 45 s means the wrapper stopped it)
-  with timeout                       124/45s 124/45s 124/45s 124/45s 124/45s 
-  with timeout --foreground          124/45s 124/45s 124/45s 124/45s 124/45s 
-  with no wrapper at all             

@@ -1,2 +1,0 @@
-msp430-elf-gcc (Mitto Systems Limited - msp430-gcc 9.3.1.11) 9.3.1
-b60851b61565e3ddd2193298a3fac5120c2402597174106cc5f8482b9e9986e6  ../msp430-gcc-9.3.1.11_linux64.tar.bz2

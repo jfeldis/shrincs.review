@@ -1,4 +1,0 @@
-verify.csv       stock=0 (156 vectors pass) | mutant=0 (156 vectors pass)
-verify_long.csv  stock=0 (10 vectors pass) | mutant=0 (10 vectors pass)
-probe(256B ctx)  stock rc=0 (correctly rejects) | mutant rc=1 (expected FALSE,stateless: context of 256 bytes signed as its first 255 -> FALSELY ACCEPTS!)
-PROOF OK: stateless ctx truncation mutant passes all 166 vectors yet falsely accepts 256-byte context stateless signature.

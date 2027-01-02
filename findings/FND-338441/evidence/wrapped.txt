@@ -1,4 +1,0 @@
-variant P2WPKH: SINGLE past the outputs -> Witness requires empty scriptSig (scriptSig kept); ALL -> Witness program hash mismatch (scriptSig empty)
-variant P2TR: SINGLE past the outputs -> Witness requires empty scriptSig (scriptSig kept); ALL -> Witness program was passed an empty witness (scriptSig empty)
-variant v16: SINGLE past the outputs -> Witness requires empty scriptSig (scriptSig kept); ALL -> Witness version reserved for soft-fork upgrades (scriptSig empty)
-variant P2MR: SINGLE past the outputs -> Witness requires empty scriptSig (scriptSig kept); ALL -> Witness version reserved for soft-fork upgrades (scriptSig empty)

@@ -1,8 +1,0 @@
-bip-wayscript.md @ 411ae094: HTTP 200, blob bbe36819e707c2c717e83e26086d982b05427224, matches pin: True
-L658 [BIP-Waystone] -> repo bips (API 200), ref bip-waystone (API 422), path bip-waystone.md: URL HTTP 404
-L659 [BIP-Schnorr-secp521r1] -> repo bips-secp521r1 (API 404), ref bips-secp521r1 (API -), path bip-schnorr-secp521r1.md: URL HTTP 404
-BitcoinWaystone/bips non-BIP branches: ['2026-12-bip-waystone', 'bip-wayscript', 'bips-secp521r1']
-BitcoinWaystone/bips@2026-12-bip-waystone:bip-waystone.md: API 200, blob 5a058c6f8b4cdf093ff60449e61e902018ba35cd
-BitcoinWaystone/bips@bips-secp521r1:bip-schnorr-secp521r1.md: API 200, blob e47dd82cfde700365b6e2ec6c9166034f818c5e5
-unresolved BitcoinWaystone reference links: 2
-exit=0

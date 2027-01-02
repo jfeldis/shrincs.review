@@ -1,9 +1,0 @@
-
-running 4 tests
-test a_new_sighting_still_restores_an_evicted_transaction ... ok
-test eviction_before_replacement_is_recorded ... ok
-test eviction_after_replacement_is_lost_and_parent_and_child_return ... ok
-test same_reports_through_apply_update_are_recorded ... ok
-
-test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
-

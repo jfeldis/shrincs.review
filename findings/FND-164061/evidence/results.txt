@@ -1,5 +1,0 @@
-n=999 satisfaction_stack=999 Tr_get_satisfaction_items=1001 node_initial_stack=999 node_reject_stack_size=False tap_check_witness_reject=False
-n=1000 satisfaction_stack=1000 Tr_get_satisfaction_items=1002 node_initial_stack=1000 node_reject_stack_size=False tap_check_witness_reject=False
-n=1001 satisfaction_stack=1001 Tr_get_satisfaction_items=1003 node_initial_stack=1001 node_reject_stack_size=True tap_check_witness_reject=True
-n=1002 satisfaction_stack=1002 Tr_get_satisfaction_items=1004 node_initial_stack=1002 node_reject_stack_size=True tap_check_witness_reject=True
-n=1003 satisfaction_stack=1003 Tr_get_satisfaction_items=1005 node_initial_stack=1003 node_reject_stack_size=True tap_check_witness_reject=True

@@ -1,7 +1,0 @@
-initial msg[0:32] all 0x55: True
-L352 is_zero_array(msg,32) -> False
-L355 does not return 0; derivation proceeds in bound mode
-derived k1 nonzero: True k2 nonzero: True
-bound_ctx_hash reads original msg bytes 0x55 before L426
-after L426 msg[0:32] all zero: True
-L440 returns 1 with the caller's 32-byte message buffer zeroed

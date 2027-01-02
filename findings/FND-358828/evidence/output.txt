@@ -1,9 +1,0 @@
-bip-0341.mediawiki blob 0764e6cb762b6c17d3b3430af5532e0c63365993
-bip-waystone.md blob 5a058c6f8b4cdf093ff60449e61e902018ba35cd
-depth_tr | r | spk_tr | items_tr | len(c)_tr | c0_tr | BIP341 validation | spk_mr | items_mr | len(c)_mr | c0_mr
-0 | 1 | 5120 | 2 | 33 | 0xc2 | succeed (unknown leaf version 0xc2) | 5220 | 2 | 33 | 0xc2
-1 | 1 | 5120 | 2 | 65 | 0xc2 | succeed (unknown leaf version 0xc2) | 5220 | 2 | 65 | 0xc2
-2 | 2 | 5120 | 2 | 97 | 0xc2 | succeed (unknown leaf version 0xc2) | 5220 | 2 | 97 | 0xc2
-3 | 0 | 5120 | 2 | 129 | 0xc2 | succeed (unknown leaf version 0xc2) | 5220 | 2 | 129 | 0xc2
-witness shape identical (item count, control length, control byte) for all depths: True
-exit=0

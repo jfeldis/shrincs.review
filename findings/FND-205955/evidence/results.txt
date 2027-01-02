@@ -1,4 +1,0 @@
-left-chain-128: bounded_root=ACCEPTED(leaves=129) | unbounded_walk=ACCEPTED(count=129, max_bit_length=128, max_path=0x80000000000000000000000000000000)
-left-chain-129: bounded_root=ValueError(leaf deeper than 128) | unbounded_walk=ACCEPTED(count=130, max_bit_length=129, max_path=0x100000000000000000000000000000000)
-right-chain-129: bounded_root=ValueError(leaf deeper than 128) | unbounded_walk=ACCEPTED(count=130, max_bit_length=129, max_path=0x1ffffffffffffffffffffffffffffffff)
-left-chain-1000: bounded_root=ValueError(leaf deeper than 128) | unbounded_walk=RecursionError(maximum recursion depth exceeded)

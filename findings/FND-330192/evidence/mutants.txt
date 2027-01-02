@@ -1,8 +1,0 @@
-baseline (unmutated pin): exit 0
-M1-contains-ignores-element: killed (3 failed checks)
-M2-erase-is-a-noop: killed (2 failed checks)
-M3-insert-drops-please-keep: SURVIVED the pin's tests
-M4-setup-drops-min-2: SURVIVED the pin's tests
-M5-epoch-never-ages: killed (64 failed checks)
-M6-depth-limit-zero: killed (11 failed checks)
-M7-one-hash-only: killed (188 failed checks)

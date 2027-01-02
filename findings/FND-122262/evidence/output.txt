@@ -1,7 +1,0 @@
-$ ./h    # 9x58 (default INT128 build), -DVERIFY ASan UBSan
-extreme A (n[0..7]=64M, n[8]=TOPM): t8 after pass 1 = 2^57 + 62
-extreme B: 64M + 63 == 2^64 - 1: 1
-max t8 after pass 1 = 2^57 + 62 (bound 2^58 - 1 holds: 1); max carry from t7 into t8 = 63; normalize vs normalize_var limb mismatches = 0
-
-$ ./h25  # 21x25 (-DUSE_FORCE_WIDEMUL_INT64), -DVERIFY ASan UBSan
-21x25 extreme (n[0..19]=64M, n[20]=TOPM): t[20] after pass 1 = 2^21 + 62; (t[20] >> 22) == 0: 1; normalize == normalize_var: 1

@@ -1,4 +1,0 @@
-mismatches vs hashlib: []
-aligned msglens (<700): [49, 185, 321, 457, 593]
-mutant differs at msglens: [49, 185, 321, 457, 593]
-shipped test msglens 4,7,32 detect mutant: False

@@ -1,9 +1,0 @@
-== B1-root-vs-reversed-program: > if (!std::ranges::equal(ComputeP2MRMerkleRoot(control, execdata.m_tapleaf_hash), std::vector<unsigned char>(program.rbegin(), program.rend()))) {
-  unit suites (pq_script_assets_tests,transaction_tests,script_tests,script_standard_tests,large_stack_item_tests): exit 201 4223 failures are detected
-== B2-root-first-31-bytes: > if (![&]{ const uint256 r{ComputeP2MRMerkleRoot(control, execdata.m_tapleaf_hash)}; return std::equal(r.begin(), r.begin() + 31, program.begin()); }()) {
-  unit suites (pq_script_assets_tests,transaction_tests,script_tests,script_standard_tests,large_stack_item_tests): exit 0 No errors detected
-== B3-branch-order-reversed: > if (!std::lexicographical_compare(a.begin(), a.end(), b.begin(), b.end())) {
-  unit suites (pq_script_assets_tests,transaction_tests,script_tests,script_standard_tests,large_stack_item_tests): exit 201 558 failures are detected
-== restore
-  unit suites (pq_script_assets_tests,transaction_tests,script_tests,script_standard_tests,large_stack_item_tests): exit 0 No errors detected
-restored

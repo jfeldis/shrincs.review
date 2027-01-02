@@ -1,6 +1,0 @@
-overlap: secnonce and pubnonce at offset 0 of one 317-byte allocation
-  after secnonce_save + pubnonce_save, bytes 0..3: f57a3d52
-  expected secnonce magic: 220edc53 ; match: False
-  bytes 268..316 (bound_mode, bound_ctx_hash, MAC) unchanged: 00 tail length 49
-control (disjoint): secnonce magic 220edc53 match: True ; pubnonce magic f57a3d52 match: True
-secnonce_save writes 317 bytes at session_impl.h:423; pubnonce_save writes 268 bytes at :424

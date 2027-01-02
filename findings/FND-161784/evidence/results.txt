@@ -1,9 +1,0 @@
-control: valid partial sig struct = magic||BE66(7): ebfb1a5200000000 ... 00000007
-alias parse (in66 == sig->data): ret=1 scalar=0
-  bytes after call: ebfb1a5200000000 ... 00000000
-  equals magic||BE66(0): True ; differs from caller input: True
-alias parse (in66 == sig): ret=1 scalar=0 equal_to_case1=True
-control parse (disjoint in66): ret=1 scalar=7 saved==magic||BE66(7):True
-alias serialize (out66 == sig->data+4): ret=1 scalar=0 out66==zeros:True struct==magic||zeros:True
-control serialize (disjoint out66): ret=1 scalar=7 out66==BE66(7):True
-serialize overlap at sig->data+0: ret=0 (magic zeroed, fails closed)

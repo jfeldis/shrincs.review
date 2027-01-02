@@ -1,5 +1,0 @@
-aggnonce at offset 0 over a one-entry pubnonces pointer array (8 bytes): clear length 268
-  pubnonces[0] bytes after clear: 0000000000000000 ; all zero: True
-  the clear extends to 268 bytes, so the caller allocation must be at least that large
-control (disjoint): pubnonces[0] nonzero: True
-ARG_CHECK(pubnonces[0] != NULL) at session_impl.h:503 reads the slot after the clear

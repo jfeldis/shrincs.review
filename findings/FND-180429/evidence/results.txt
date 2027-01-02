@@ -1,9 +1,0 @@
-secnonce_size 317 pubnonce_size 268
-layout {'magic': (0, 4), 'k1': (4, 70), 'k2': (70, 136), 'pk': (136, 268), 'bound_mode': (268, 269), 'bound_ctx_hash': (269, 301), 'mac': (301, 317)}
-clear_range [0, 32] magic_zeroed True k1_prefix_zeroed True
-initial_rand_nonzero True
-saved_magic 220edc53 after_magic 00000000
-saved_k1_prefix 7c7c7c7c7c7c after_k1_prefix 000000000000
-later_secnonce_load_magic_ok False
-alt_offset4_k1_altered_mac_unchanged True
-model_ok

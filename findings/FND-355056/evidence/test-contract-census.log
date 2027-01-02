@@ -1,5 +1,0 @@
-CPP_FILES=763 TEST_FILES=206 FUNCTIONAL_P2MR_FILES=2
-DIRECT_TEST_SIGNSTEP_REFS=0 FILES=[]
-TEST_MISSING_FIELD_REFS=0 FILES=[]
-FUNCTIONAL_SIGNING_REFS=0 FILES=[]
-PASS: no in-tree test directly names SignStep or the four missing fields; P2MR functional files have no signing-call assertion.

@@ -1,9 +1,0 @@
-# Variant: the other generated header without util.h, curves/secp521r1_field_mul.h, included first, run 2
-M-default-first: exit 1; errors 18, warnings 0 (excess initializers: 0, conflicting types: 5, overflow: 0)
-M-default-control: exit 0; errors 0, warnings 0 (excess initializers: 0, conflicting types: 0, overflow: 0)
-M-int64-first: exit 1; errors 14, warnings 0 (excess initializers: 0, conflicting types: 0, overflow: 0)
-M-int64-control: exit 0; errors 0, warnings 0 (excess initializers: 0, conflicting types: 0, overflow: 0)
-X-i686-linux-gnu-gcc-M-first: exit 1; errors 14, warnings 0 (excess initializers: 0, conflicting types: 0, overflow: 0)
-X-i686-linux-gnu-gcc-M-control: exit 0; errors 0, warnings 0 (excess initializers: 0, conflicting types: 0, overflow: 0)
-X-arm-linux-gnueabihf-gcc-M-first: exit 1; errors 14, warnings 0 (excess initializers: 0, conflicting types: 0, overflow: 0)
-X-arm-linux-gnueabihf-gcc-M-control: exit 0; errors 0, warnings 0 (excess initializers: 0, conflicting types: 0, overflow: 0)

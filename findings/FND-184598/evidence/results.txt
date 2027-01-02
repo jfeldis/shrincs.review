@@ -1,5 +1,0 @@
-offset 0 before: magic_ok=True y_zero=False
-offset 0 after : magic_ok=False y_zero=False
-offset 70 before: magic_ok=True y_zero=False
-offset 70 after : magic_ok=True y_zero=True
-disjoint control: magic_ok=True y_zero=False

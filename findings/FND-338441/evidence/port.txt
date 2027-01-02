@@ -1,5 +1,0 @@
-# Port of the five findings listed for this lease, looked for in SignTransaction, IsSegWitOutput and utxoupdatepsbt at d8b78453
-FND-050113 (P2MR signers honour any sighash type): SignTransaction on bare P2MR inputs with every sighash value 0..255 (limits.out) produces no signature for any of them: ProduceSignature clears the fields and the input fails with the upgradable-witness error, or is skipped for SINGLE past the outputs; there is no P2MR signer in the node to honour a type
-FND-003430 (multi-leaf signing burns several SHRINCS counters): the node signs no P2MR input (limits.out: 16304 of 16304 signing attempts end unsigned), so no counter exists to burn; doc/p2mr-pqc.md L306-308 says the only signers are test-only
-FND-003257 (no rule for multi-round signing): the same doc limit; nothing in the node signs, read, not run
-FND-203655 (form-name bytes of a message digest unspecified) and FND-019759 (MPC hub seat claim): neither the message digest of that appendix nor any network service is on this code path; not applicable

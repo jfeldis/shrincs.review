@@ -1,5 +1,0 @@
-order n has 521 bits
-2 hash output(s): 14 nonces over the committed keys and messages; widest 521 bits, narrowest 518 bits; every nonce below 2^512: False
-    a nonce above 2^512, which only the full 1024-bit derivation can reach: 14 of 14
-1 hash output(s): 14 nonces over the committed keys and messages; widest 512 bits, narrowest 510 bits; every nonce below 2^512: True
-    a nonce above 2^512, which only the full 1024-bit derivation can reach: 0 of 14

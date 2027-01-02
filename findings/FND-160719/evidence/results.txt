@@ -1,6 +1,0 @@
-pointer before clear: 0x00007f0000000100
-pointer after clear:  0x00007f0000000000
-pointer changed: True  still non-NULL: True
-target object length: 268 magic ok: True
-L503-504 would read 268 bytes at 0x00007f0000000000
-saved aggnonce length: 268 points equal unintended target points: True

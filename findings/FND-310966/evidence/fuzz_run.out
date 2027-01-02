@@ -1,2 +1,0 @@
-Invocation: repro_driver --fuzz 50000 424242 (seed passed as argv[3])
-FUZZ SUMMARY cases=50000 p2sh_wrapped_p2mr_checked=16043 A_descriptor_or_solver_failures=0 B_sign_and_stdverify_cases=16043 B_failures=0 C_iswitnessstandard_cases=16043 C_failures=0 infer_null_count=0

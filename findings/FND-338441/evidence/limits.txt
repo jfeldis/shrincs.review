@@ -1,1 +1,0 @@
-limits: swept sighash=0..255, input_index=0..3, outputs=0..3, caller scriptSig empty or OP_1, caller witness empty or 2 items, 4 bare P2MR inputs: 16384 cases, 0 differ from the rule; ProduceSignature ran in 16304 (all cleared, upgradable-witness error); skipped in 80 (caller fields kept), 40 of them WITNESS_MALLEATED

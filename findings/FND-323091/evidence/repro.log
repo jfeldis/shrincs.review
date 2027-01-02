@@ -1,8 +1,0 @@
-[PASS] Witness 1a: 'given r : r^2 != t' passes validate/check/gen_lean/export as equality 'r^2 = t'
-[PASS] Witness 1b: 'given r.x : r.x^2 = t' lexes via TOKEN L23, bypasses L602 (unlike 'r.x = t'), and passes validate/check/gen_lean/export
-[PASS] Witness 2: 'given r : r^3 = t' (degree 3) passes validate() and gen_lean.py, rejected only in check.py L176
-[PASS] Witness 3: duplicate outputs 'program x -> y y' pass validate(), emit '∃ y y', '{x y y : 𝔽}', and duplicate ω_y
-[PASS] Witness 4: direct extra-input output 'i = inv(x)' passes validate(), crashes gen_lean.py L137
-[PASS] Witness 5: nested 'y = 1 + inv(x)' passes validate() as kind='line', cost={} (0I), extra_inputs=[], fails only in check.py L48
-[PASS] Witness 6: unvalidated const/mask names, duplicate 'in P', and 'excluding' without 'exactly' pass validate()
-[PASS] Controls: valid equality 'given r : r^2 = t' charges 1R; invalid unused, duplicate line defs, and unstated outputs are rejected
