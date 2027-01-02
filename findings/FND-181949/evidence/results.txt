@@ -1,2 +1,0 @@
-before: magic_intact True len 268
-after: magic_intact False pubnonce_load_magic_arg_check True point1_nonzero False point2_nonzero False

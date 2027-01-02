@@ -1,2 +1,0 @@
-# The sweep read as a bounded enumeration of the gate's input class (same run as sweep.txt)
-sweep: swept witness_version=0..16 (and the opcodes 0x4f and 0x61 either side), program_length=0..41, each also with one trailing byte: 1596 scripts, 0 differ from the BIP141 model, 663 accepted

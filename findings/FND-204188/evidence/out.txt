@@ -1,4 +1,0 @@
-scalar_mul e*sk (fixed e): work min/mean/max/stdev 26720 27989 28838 326.2
-corr(work, HW(sk)) = 0.679
-fe_mul_inner random inputs: work min/mean/max/stdev 29780 32270 34153 627.1
-fe_mul_inner fixed a, random b: stdev 101.8 range 539

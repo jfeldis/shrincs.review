@@ -1,6 +1,0 @@
-x=1 zeta=-250 f_top=-1 g_top=0 sign=-1 masks: cond_add_1=0 vcond_negate=-1 cond_add_2=-1 inverse_ok=True
-x=3 zeta=-248 f_top=0 g_top=0 sign=0 masks: cond_add_1=0 vcond_negate=0 cond_add_2=0 inverse_ok=True
-x=2 zeta=-250 f_top=-1 g_top=0 sign=-1 masks: cond_add_1=0 vcond_negate=-1 cond_add_2=-1 inverse_ok=True
-x=5 zeta=-249 f_top=0 g_top=0 sign=0 masks: cond_add_1=0 vcond_negate=0 cond_add_2=0 inverse_ok=True
-x=7 zeta=-247 f_top=-1 g_top=0 sign=-1 masks: cond_add_1=0 vcond_negate=-1 cond_add_2=-1 inverse_ok=True
-x=11 zeta=-249 f_top=-1 g_top=0 sign=-1 masks: cond_add_1=0 vcond_negate=-1 cond_add_2=-1 inverse_ok=True

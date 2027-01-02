@@ -1,8 +1,0 @@
-magic intact: True
-fin_nonce (4..135) intact: True
-noncecoef (136..201) after clear: 0
-challenge (202..267) after clear: 0
-tweak_term (268..333) intact: 13
-after L745-746: noncecoef field = 55878890433217540 (not original 7)
-after L745-746: challenge field = 13 (not original 11)
-return 1 with const session bytes 136..267 replaced by packed66(fin_nonce)||BE66(s)

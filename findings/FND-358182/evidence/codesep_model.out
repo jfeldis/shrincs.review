@@ -1,4 +1,0 @@
-ops [(0, '0xab'), (1, '0x4c'), (2, '0xac')]
-codesep_pos at CHECKSIG, LE bytes: 00000000
-no codesep executed: ffffffff
-script 2: push then CODESEPARATOR: opcode position 1, byte offset 149

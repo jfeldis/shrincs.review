@@ -1,6 +1,0 @@
-pq_script_assets.json: 168 entries, 2 multi-input, 0 with any witness v0 prevout, 36 with a P2MR prevout, 0 multi-input among P2MR entries
- multi: (['OP_1/P2TR', 'OP_1/P2TR'], 'failure', 'c2/single: SIGHASH_SINGLE without an output at its index')
- multi: (['OP_1/P2TR', 'OP_1/P2TR'], 'failure', 'p521/tapscript: SIGHASH_SINGLE without an output at its index')
-feature_tapscript_c2.py: vin constructions = [1, 2]
-feature_p521_tapscript.py: vin constructions = [1, 1, 2, 1]
-feature_p2mr.py: vin constructions = [1]

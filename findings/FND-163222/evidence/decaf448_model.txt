@@ -1,2 +1,0 @@
-reference: {'B1_count': 16, 'B2_count': 21, 'B3_count': 7, 'B1_ok': True, 'B2_ok': True, 'B3_ok': True, 'l_times_G_is_identity': True}
-mutant   : {'B1_count': 16, 'B2_count': 21, 'B3_count': 7, 'B1_ok': True, 'B2_ok': True, 'B3_ok': True, 'l_times_G_is_identity': True}

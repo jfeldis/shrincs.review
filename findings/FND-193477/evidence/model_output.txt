@@ -1,5 +1,0 @@
-leaf 'single' depth 5, control 193 bytes, witness 311 bytes, budget 361
-sig[0]=0x69: charge 160, budget left 201 -> size check reached (ERR_SIG_SIZE)
-sig[0]=0xff: charge 750, budget left -389 -> fails on validation weight (ERR_WEIGHT)
-x top byte 0xff in 273 of 65536 consecutive points (expected 256)
-heuristic per-run probability 0.003906 (1/256 = 0.003906); P(at least one in 100 runs) 0.324

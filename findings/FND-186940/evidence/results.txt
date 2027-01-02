@@ -1,9 +1,0 @@
-cache layout: magic[0:4] pk[4:136] second_pk[136:268] pks_hash[268:332] tweak[332:398]
-x=0: BE66(x)[0]=0x00 magic[0]=0xf4 differ=True
-x=p-1: BE66(x)[0]=0x01 magic[0]=0xf4 differ=True
-after cache_save: magic ok = True
-after pubkey_save at offset 0:
-  cache[0:4] = 01ffffff magic = f4adbb52
-  cache_load memcmp(magic) == 0: False
-  agg_pk bytes intact (equal to BE66(x)||BE66(y)): True
-disjoint control: magic ok = True agg ok = True

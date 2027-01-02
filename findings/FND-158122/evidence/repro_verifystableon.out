@@ -1,9 +1,0 @@
-initial_oracles=16
-reachable_pairs_checked=64
-max_reachable_prob_gap=0.0
-reproProb_before=0.0, reproProb_after=0.0
-verifystableon_failing_initial_oracles=4/16
-  fail[1]: H=[0, 0, 1, 1] -> H'=[0, 0, 0, 0] (hamming=2 > n=1), verify(H)=0, verify(H')=1
-  fail[2]: H=[0, 1, 1, 1] -> H'=[0, 1, 0, 0] (hamming=2 > n=1), verify(H)=0, verify(H')=1
-  fail[3]: H=[1, 0, 1, 1] -> H'=[1, 0, 0, 0] (hamming=2 > n=1), verify(H)=0, verify(H')=1
-  fail[4]: H=[1, 1, 1, 1] -> H'=[1, 1, 0, 0] (hamming=2 > n=1), verify(H)=0, verify(H')=1

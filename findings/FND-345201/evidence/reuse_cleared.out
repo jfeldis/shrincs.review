@@ -1,9 +1,0 @@
-=== the same two calls with the clear the harness destructor would have done ===
-=== case: registration_reuse_tests/registration_twice_with_a_clear_between ===
-Running 1 test case...
-
-=== the same two calls with a clear between them ===
-  both returned
-
-*** No errors detected
-=== exit: 0 ===

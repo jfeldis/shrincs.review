@@ -1,7 +1,0 @@
-M0 pinned tree | diff: none | exit 0 | test result: ok. 137 passed; 0 failed test result: ok. 0 passed; 0 failed | failed: none
-M1 P521Pk parser: a non-hex digit reads as 0 (mr.rs parse_hex) | diff: 1 1 src/descriptor/mr.rs | exit 0 | test result: ok. 137 passed; 0 failed test result: ok. 0 passed; 0 failed | failed: none
-M2 ShrincsPk parser: a non-hex digit reads as 0 (mux.rs from_str) | diff: 1 1 src/descriptor/mux.rs | exit 101 | test result: FAILED. 136 passed; 1 failed | failed: descriptor::mux::tests::invalid_leaves result: 
-M3 P521Pk parser: no uppercase digits | diff: 0 1 src/descriptor/mr.rs | exit 0 | test result: ok. 137 passed; 0 failed test result: ok. 0 passed; 0 failed | failed: none
-M4 ShrincsPk parser: no uppercase digits | diff: 0 1 src/descriptor/mux.rs | exit 0 | test result: ok. 137 passed; 0 failed test result: ok. 0 passed; 0 failed | failed: none
-M5 P521Pk parser: length not checked upward (accepts longer text) | diff: 1 1 src/descriptor/mr.rs | exit 101 | test result: FAILED. 136 passed; 1 failed | failed: descriptor::mr::tests::secp256k1_hybrid_invalid result: 
-M6 ShrincsPk parser: length not checked upward | diff: 1 1 src/descriptor/mux.rs | exit 0 | test result: ok. 137 passed; 0 failed test result: ok. 0 passed; 0 failed | failed: none

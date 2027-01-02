@@ -1,8 +1,0 @@
-width 66 equation remainder 0 y parity 0
-02 1 True wrong length
-02 133 True wrong length
-03 1 True wrong length
-03 133 True wrong length
-02 67 True pass length matches point encoder True
-04 133 False pass length matches point encoder True
-06 133 False pass length matches point encoder False

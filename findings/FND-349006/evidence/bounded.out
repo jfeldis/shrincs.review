@@ -1,4 +1,0 @@
-9x58: every one of 10077696 inputs (limbs from the 6 edge values each): wrong 0, of value 0 mod p 3
-exit 0
-21x25: 10000000 inputs drawn from the 6 edge values per limb, a third with every low limb M or M+1: wrong 0, of value 0 mod p 1735
-exit 0

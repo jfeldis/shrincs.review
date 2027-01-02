@@ -1,9 +1,0 @@
-ECDSA entry: a 33-byte key with a 104-byte signature against a
-65-byte key with a 72-byte signature, the same 137 bytes after the hash
-  as the pin reaches them (0x02 against 0x04): two entries
-  with the same first byte in both: ONE ENTRY FOR BOTH
-    38e11c2c4bc37357c9a8bfad217d678f853fb3e859f0edb7a4e500e73d4ac2fd
-    38e11c2c4bc37357c9a8bfad217d678f853fb3e859f0edb7a4e500e73d4ac2fd
-
-Schnorr entry: the key is 32 bytes, so only the signature varies
-  a 64-byte and a 65-byte signature: two entries

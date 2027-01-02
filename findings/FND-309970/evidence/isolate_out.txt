@@ -1,3 +1,0 @@
-keypair_load(mismatched)=1
-sign(mismatched): ret=0
-kp1-sig vs kp2-pub verify=0

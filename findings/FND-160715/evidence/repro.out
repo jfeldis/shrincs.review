@@ -1,6 +1,0 @@
-CASE1 multi_a(2,02||X,03||X): from_str + sanity_check + derived.sanity_check = OK
-CASE1 extract OK: witness lens=[64, 64, 70, 33], wit[0]==wit[1]: true
-CASE1B or_b(pk(02||X),s:pk(03||X)): from_str + sanity_check = OK
-CASE2 wsh(multi(2,[deadbeef/0']K,K)): from_str + sanity_check = OK
-CASE3 multipath: from_str + sanity_check + into_single_descriptors = OK; b0=Err(AnalysisError(RepeatedPubkeys)), b1=Ok(())
-CASE4 RawPkH: from_str_ext(sane().raw_pkh()) = OK, has_repeated_keys=false

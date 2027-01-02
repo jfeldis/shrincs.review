@@ -1,6 +1,0 @@
-fresh clone at 5576d1da62415864b2046e0e208ad63f89d95258, working tree clean: yes
-field_21x25_impl.h blob 0ba766e7357c1d18aebd5e841677ca7de5f9924e (pin record: 0ba766e7357c1d18aebd5e841677ca7de5f9924e)
-control (as pinned): make check-tests pass; test_core 1024: pass; test_core_verify 512: pass; fecheck (20,000 random cases and the 265 edges) wrong: 0; bounded: 21x25: 10000000 inputs drawn from the 6 edge values per limb, a third with every low limb M or M+1: wrong 0, of value 0 mod p 1735
-M7 line 56: x = (t[20] >> 21) | (uint32_t)((int)(m == P521_FE_M));
-M7 (top-limb term removed): make check-tests pass; test_core 1024: FAIL (src/tests.c:193: test condition failed: p521_fe_equal(&c, &d)); test_core_verify 512: FAIL (src/field_21x25_impl.h:63: test condition failed: (t[20] >> 21) == x); fecheck (20,000 random cases and the 265 edges) wrong: 5; bounded: BAD: 1ffffff 1ffffff 1ffffff 1ffffff 1ffffff 1ffffff 1ffffff 1ffffff 1ffffff 1ffffff 1ffffff 1ffffff 1ffffff 1ffffff 1ffffff 1ffffff 1ffffff
-restored: 0 changed files

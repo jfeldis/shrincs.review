@@ -1,4 +1,0 @@
-# Documented claims on this path
-src/rpc/rawtransaction.cpp L1849 (utxoupdatepsbt help): 'Updates all segwit inputs and outputs in a PSBT with data from ... the UTXO set, txindex, or the mempool'. On the pin a confirmed P2MR input gets its witness_utxo from the UTXO set (utxoupdate_versions.py, 'none' in mutants.out), as for v0 and v1.
-doc/p2mr-pqc.md L306-308: 'The wallet, descriptors, PSBT and signrawtransaction know nothing of P2MR.' The PSBT updater does handle P2MR through the version-agnostic IsSegWitOutput (sign.cpp L1012), so the claim is true of signing and descriptors, not of the updater; no pinned test holds either behaviour for P2MR.
-src/script/sign.cpp L1062-1064 comment 'Only sign SIGHASH_SINGLE if there's a corresponding output' holds on every case swept (limits.out).

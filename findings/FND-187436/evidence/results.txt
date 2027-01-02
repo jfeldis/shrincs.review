@@ -1,5 +1,0 @@
-magic before: 9deee953
-magic after offset-0 clear: 00000000
-L195 magic memcmp passes: False
-bytes zeroed by the clear: 132 (covers magic 0..3 and fin_nonce 4..131)
-offset 4: magic intact: True fin_nonce.y zero: True

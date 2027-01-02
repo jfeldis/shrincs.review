@@ -1,8 +1,0 @@
-P521_SC_N bit length: 521
-original d valid: True  hex head: 01010203  hex tail: 3e3f4041
-offsets 0..66 fail closed (zero scalar): True
-fail-open offsets returning 1 with a changed valid key: 67 .. 131 count 65
-k=67: surviving low bytes=1 valid=True changed=True altered d head=00000000
-k=100: surviving low bytes=34 valid=True changed=True altered d head=00000000
-k=131: surviving low bytes=65 valid=True changed=True altered d head=00010203
-k=100 altered scalar valid and below 2^272: True

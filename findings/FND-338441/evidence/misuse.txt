@@ -1,9 +1,0 @@
-misuse: SINGLE, index 0, no outputs, dirty scriptSig -> Witness requires empty scriptSig; scriptSig kept, witness empty
-misuse: SINGLE|ANYONECANPAY, index 0, no outputs, dirty scriptSig -> Witness requires empty scriptSig; scriptSig kept, witness empty
-misuse: ALL, index 0, no outputs, dirty scriptSig -> Witness version reserved for soft-fork upgrades; scriptSig empty, witness empty
-misuse: SINGLE, index 0, no outputs, dirty scriptSig, amount MAX_MONEY, dirty witness -> Missing amount; scriptSig kept, witness kept
-misuse: SINGLE, index 0, no outputs, dirty witness only, amount MAX_MONEY -> Missing amount; scriptSig empty, witness kept
-misuse: SINGLE, all-zero P2MR program, dirty scriptSig -> Script evaluated without error but finished with a false/empty top stack element; scriptSig kept, witness empty
-misuse: SINGLE, all-zero P2MR program, clean -> Script evaluated without error but finished with a false/empty top stack element; scriptSig empty, witness empty
-misuse: ALL, all-zero P2MR program, clean -> Script evaluated without error but finished with a false/empty top stack element; scriptSig empty, witness empty
-misuse: SINGLE (0x83 with ANYONECANPAY), sighash 0x103 (out of byte range), dirty scriptSig -> Witness version reserved for soft-fork upgrades; scriptSig empty, witness empty

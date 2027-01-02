@@ -1,8 +1,0 @@
-{
-  "schema": "shrincs-witness/1",
-  "kind": "python",
-  "entry": "repro.py",
-  "pins": ["PIN-EXT-ext-bdk-hashcover"],
-  "expected_exit": 0,
-  "timeout_sec": 30
-}

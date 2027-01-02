@@ -1,6 +1,0 @@
-SLH-DSA-128s: pk 32 B (taken by secp256k1 (BIP340) in 0xc2; prefixed 33 B free), sig 7856 B, +hash_type 7857 B, over 6,000 by 1857
-SLH-DSA-128f: pk 32 B (taken by secp256k1 (BIP340) in 0xc2; prefixed 33 B free), sig 17088 B, +hash_type 17089 B, over 6,000 by 11089
-SLH-DSA-192s: pk 48 B (taken by SHRINCS in 0xc2; prefixed 49 B free), sig 16224 B, +hash_type 16225 B, over 6,000 by 10225
-SLH-DSA-192f: pk 48 B (taken by SHRINCS in 0xc2; prefixed 49 B free), sig 35664 B, +hash_type 35665 B, over 6,000 by 29665
-SLH-DSA-256s: pk 64 B (free in 0xc2; prefixed 65 B free), sig 29792 B, +hash_type 29793 B, over 6,000 by 23793
-SLH-DSA-256f: pk 64 B (free in 0xc2; prefixed 65 B free), sig 49856 B, +hash_type 49857 B, over 6,000 by 43857

@@ -1,8 +1,0 @@
-row=0 leaf=0xc2 kv=0x07 bip340(rec)=True(ok) bip340(con)=True(ok) p521(rec)=True(ok) p521(con)=True(ok) err=None
-row=1 leaf=0xc2 kv=0x07 bip340(rec)=True(ok) bip340(con)=True(ok) p521(rec)=True(ok) p521(con)=True(ok) err=None
-row=2 leaf=0xc4 kv=0x06 bip340(rec)=True(ok) bip340(con)=True(ok) p521(rec)=True(ok) p521(con)=True(ok) err=None
-row=3 leaf=0xc4 kv=0x06 bip340(rec)=True(ok) bip340(con)=True(ok) p521(rec)=True(ok) p521(con)=True(ok) err=None
-row=4 leaf=0xc2 kv=0x07 bip340(rec)=True(ok) bip340(con)=True(ok) p521(rec)=True(ok) p521(con)=False(odd_y) err='Invalid P-521 Schnorr signature'
-row=5 leaf=0xc2 kv=0x07 bip340(rec)=True(ok) bip340(con)=True(ok) p521(rec)=True(ok) p521(con)=True(ok) err='Invalid SHRINCS signature'
-row=6 leaf=0xc4 kv=0x06 bip340(rec)=True(ok) bip340(con)=True(ok) p521(rec)=True(ok) p521(con)=False(odd_y) err='Invalid P-521 Schnorr signature'
-row=7 leaf=0xc4 kv=0x06 bip340(rec)=True(ok) bip340(con)=False(odd_y) p521(rec)=True(ok) p521(con)=False(odd_y) err='Invalid secp256k1 Schnorr signature of a P2MR hybrid key'

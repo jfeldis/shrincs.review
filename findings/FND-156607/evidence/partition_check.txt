@@ -1,4 +1,0 @@
-top-tree counts over all 2^24 indices: {0: 4194304, 1: 4194304, 2: 4194304, 3: 4194304}
-examples: {'0x0': {'leaf_idx': [0, 0], 'tree_idx': [0, 0], 'pors_tree_address': 0}, '0x3fffff': {'leaf_idx': [2047, 2047], 'tree_idx': [2047, 0], 'pors_tree_address': 4194303}, '0x400000': {'leaf_idx': [0, 0], 'tree_idx': [2048, 1], 'pors_tree_address': 4194304}, '0xffffff': {'leaf_idx': [2047, 2047], 'tree_idx': [8191, 3], 'pors_tree_address': 16777215}}
-zero fraction: 4194304 / 16777216 = 0.25
-default H_PRIME=12 control: every 24-bit index has top tree zero

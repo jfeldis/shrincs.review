@@ -1,3 +1,0 @@
-pubnonce memset_bytes 268 magic_intact_before True cache_magic_intact_after False keyagg_cache_load_arg_check_0 True
-secnonce memset_bytes 317 magic_intact_before True cache_magic_intact_after False keyagg_cache_load_arg_check_0 True
-=> keyagg_impl.h:33 ARG_CHECK(memcmp(ptr, magic, 4) == 0) fails

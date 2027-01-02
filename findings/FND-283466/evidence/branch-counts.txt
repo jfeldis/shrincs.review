@@ -1,5 +1,0 @@
-msp430-elf-gcc (Mitto Systems Limited - msp430-gcc 9.3.1.11) 9.3.1
-O1 conditional_branches=24 jnc=24 mpyll_relocs=2
-O2 conditional_branches=23 jnc=23 mpyll_relocs=4
-O3 conditional_branches=23 jnc=23 mpyll_relocs=4
-Os conditional_branches=23 jnc=23 mpyll_relocs=2

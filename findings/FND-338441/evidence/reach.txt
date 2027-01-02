@@ -1,4 +1,0 @@
-# Reach: IsSegWitOutput driven with real scripts against a BIP141 model (probe.cpp sweep, fuzz, p2sh), and the sanitizer run
-sweep: swept witness_version=0..16 (and the opcodes 0x4f and 0x61 either side), program_length=0..41, each also with one trailing byte: 1596 scripts, 0 differ from the BIP141 model, 663 accepted
-fuzz: 300000 random scripts (half shaped like witness programs with random version, push length and size), 0 differ from the BIP141 model, 69907 accepted
-p2sh: P2SH wrapping a 32-byte witness program of version 0..16: 17 cases, 0 where it is not accepted with the redeem script or accepted without it; a P2SH of a non-witness redeem script accepted: 0

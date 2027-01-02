@@ -1,6 +1,0 @@
-[OK] PIN-EXT-ext-schnorr448 manifest verified at 96710ea251eceb396934b4457f611421f7b0b9f8 (6 blobs)
-[OK] Fetched pinned source blobs and exact line numbers verified bit-for-bit
-[OK] GRV-083653 (created 2026-12-19, subject COD-ext-fiat-crypto-p448) omits FND-074646, FND-080953, FND-076726
-[OK] FND-074646 (2026-12-17) ReleaseFast derive_xprv witness: seckey offsets=[31820, 32324, 32496] (56B), chain_code offsets=[32552] (32B), contiguous 88B ExtendedSecretKey at 32496..32584
-[OK] FND-080953 (2026-12-17) ReleaseFast witness: xpub_from_xprv input seckey=2; derive_xprv parent=3, child=1
-[OK] FND-076726 (2026-12-17) ReleaseFast witness: schnorr448_sign leaves full 56B secret-key and nonce/aux copies

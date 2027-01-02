@@ -1,3 +1,0 @@
-control matched: ret=1 sig132_zero=0
-mismatched pub!=sk*G: ret=0 sig132_zero=1
-mismatched (2nd try): ret=0 sig132_zero=1

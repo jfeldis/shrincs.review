@@ -1,6 +1,0 @@
-PASS 1: pre-signed 0xc2 P2MR input (amount given) -> witness wiped to [], exit_code=0, stderr=''
-PASS 2: pre-signed signature-free P2MR input (amount given) -> ALSO wiped to [], exit_code=0
-PASS 3: pre-signed P2MR input (amount omitted) -> Missing amount guard bypassed, witness=[], exit_code=0
-PASS 4 (Taproot key-path control): witness preserved with amount; Missing amount raised (exit_code=1) without amount
-PASS 4 (Taproot signature-free script-path control): witness preserved with amount; Missing amount raised (exit_code=1) without amount
-PASS 5: boundary exceptions (omitted prevtxs entry; SIGHASH_SINGLE with i >= vout.size()) verified

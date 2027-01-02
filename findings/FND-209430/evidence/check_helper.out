@@ -1,4 +1,0 @@
-pairs checked: 4000121, mismatches: 0
-__umulsidi3 carries per call over 2,000,000 random pairs: 0:1437554 1:479303 2:83143
-insns: 3*5 -> 18, 0xffffffff*0xffffffff -> 20
-exit=0

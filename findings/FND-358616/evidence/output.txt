@@ -1,6 +1,0 @@
-python blocks start lines: [109, 115, 129, 152]
-import hashlib anywhere: False
-ERR ns['tagged_hash']('TapLeaf', b'') NameError name 'hashlib' is not defined at bip-waystone.md line 110
-ERR ns['p2mr_output_script']((0xc2, bytes([0x51]))) NameError name 'ser_script' is not defined at bip-waystone.md line 118
-ERR with hashlib NameError name 'ser_script' is not defined line 118
-exit 0

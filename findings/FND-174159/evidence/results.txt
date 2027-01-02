@@ -1,7 +1,0 @@
-Compiler: avr-gcc (GCC) 14.2.0
-at90usb162  -O1 | __muldi3=True  __umulsidi3=False | MACC5x5(nz 11): 200049..219169 (sp=19120, uniq=8/11, 0=199969) | WIDE(nz 11): 54991..55471 (sp=480, uniq=7/11, 0=54911) | SCMOV: 1677..1677 (sp=0)
-at90usb162  -O2 | __muldi3=True  __umulsidi3=False | MACC5x5(nz 11): 197852..216972 (sp=19120, uniq=8/11, 0=197772) | WIDE(nz 11): 54290..54770 (sp=480, uniq=7/11, 0=54210) | SCMOV: 1681..1681 (sp=0)
-at90usb162  -O3 | __muldi3=True  __umulsidi3=False | MACC5x5(nz 11): 197544..211624 (sp=14080, uniq=8/11, 0=197544) | WIDE(nz 11): 35086..35086 (sp=0, uniq=1/11, 0=35086) | SCMOV: 1166..1166 (sp=0)
-at90usb162  -Os | __muldi3=True  __umulsidi3=False | MACC5x5(nz 11): 198768..217888 (sp=19120, uniq=8/11, 0=198688) | WIDE(nz 11): 54904..55384 (sp=480, uniq=7/11, 0=54824) | SCMOV: 1623..1623 (sp=0)
-atmega2560  -O2 | __muldi3=False __umulsidi3=True  | MACC5x5(nz 11): 74974..75074 (sp=100, uniq=6/11, 0=74974) | WIDE(nz 11): 42460..42460 (sp=0, uniq=1/11, 0=42460) | SCMOV: 1686..1686 (sp=0)
-atmega2560  -Os | __muldi3=False __umulsidi3=True  | MACC5x5(nz 11): 73166..73266 (sp=100, uniq=6/11, 0=73166) | WIDE(nz 11): 43142..43142 (sp=0, uniq=1/11, 0=43142) | SCMOV: 1628..1628 (sp=0)

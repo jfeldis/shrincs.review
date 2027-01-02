@@ -1,6 +1,0 @@
-disjoint control: magic ok, tweak = 0 overflow = False
-offset 332: magic ok, pk unchanged = True second_pk unchanged = True pks_hash unchanged = True
-offset 332: tweak bytes == BE66(G.x)? True
-offset 332: tweak == G.x? True tweak != 0? True overflow? False
-bytes written past 398-byte cache: 66
-G.x < N: True leading byte of BE66(G.x): 0

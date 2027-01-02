@@ -1,8 +1,0 @@
--1 bitLength=0 testBit0=true testBit1=true testBit2=true low32=15 xor3k=2 bitLength3k=2
--2 bitLength=1 testBit0=false testBit1=true testBit2=true low32=14 xor3k=4 bitLength3k=3
--3 bitLength=2 testBit0=true testBit1=false testBit2=true low32=13 xor3k=10 bitLength3k=4
--4 bitLength=2 testBit0=false testBit1=false testBit2=true low32=12 xor3k=8 bitLength3k=4
--5 bitLength=3 testBit0=true testBit1=true testBit2=false low32=11 xor3k=10 bitLength3k=4
--6 bitLength=3 testBit0=false testBit1=true testBit2=false low32=10 xor3k=20 bitLength3k=5
--9 bitLength=4 testBit0=true testBit1=true testBit2=true low32=7 xor3k=18 bitLength3k=5
--15 bitLength=4 testBit0=true testBit1=false testBit2=false low32=1 xor3k=34 bitLength3k=6

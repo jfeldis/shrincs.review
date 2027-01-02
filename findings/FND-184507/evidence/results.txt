@@ -1,7 +1,0 @@
-A before: y all-zero = False
-A after memset(agg_pk,0,132): y all-zero after clear = True
-B before: y all-zero = False
-B after memset(keyagg_cache,0,398): y all-zero after clear = True
-C before: y all-zero = False
-C after memset(keyagg_cache,0,398): y all-zero after clear = True
-D disjoint control: y all-zero after clear = False

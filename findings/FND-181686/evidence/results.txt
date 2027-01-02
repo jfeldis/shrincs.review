@@ -1,5 +1,0 @@
-offset0_magic_intact False offset0_magic_arg_check True offset0_trailing_bytes b'\x00\x00\x00\x02'
-offset4_magic_intact True offset4_scalar_zero True
-offset1_magic_intact False
-offset2_magic_intact False
-offset3_magic_intact False

@@ -1,8 +1,0 @@
-agg_pk at offset 0 over the pubkeys pointer array (16 bytes): clear length 132
-  pubkeys[0] bytes after clear: 0000000000000000; all zero: True
-  pubkeys[1] bytes after clear: 0000000000000000; all zero: True
-keyagg_cache at offset 0 over the pubkeys pointer array (16 bytes): clear length 398
-  pubkeys[0] bytes after clear: 0000000000000000; all zero: True
-  pubkeys[1] bytes after clear: 0000000000000000; all zero: True
-control (disjoint): pubkeys[0] nonzero: True ; pubkeys[1] nonzero: True
-arg check at keyagg_impl.h:122 reads pubkeys[0] after the clear

@@ -1,2 +1,0 @@
-sig  0 B | Wayscript: 1: pass ; 2: skip (sig empty) ; 3: skip ; 4: skip ; 5: failed check, push empty vector | BIP342 1-byte key: unknown type: push empty vector
-sig 65 B | Wayscript: 1: pass ; 2: charge 50, budget 950 ; 3: fail (key_data 0 != 32) | BIP342 1-byte key: unknown type: success, push 0x01

@@ -1,8 +1,0 @@
-secnonce_size 317 pubnonce_size 268
-secnonce_layout {'magic': (0, 4), 'k1': (4, 70), 'k2': (70, 136), 'pk': (136, 268), 'bound_mode': (268, 269), 'bound_ctx_hash': (269, 301), 'mac': (301, 317)}
-clear_range [0, 317] msg_range [285, 317]
-msg_inside_cleared_range True msg_bytes_after_clear 0000000000000000000000000000000000000000000000000000000000000000
-msg_changed True bound_mode_selected True
-illustrative_shake256_frame_differs True
-caller_msg_region_overwritten_by_secnonce_save True
-model_ok

@@ -1,9 +1,0 @@
-# stub headers used for the library compile (build.sh -Istub): one file each
-## stub/stdio.h
-typedef struct FILE FILE; extern FILE *stderr; int fprintf(FILE*, const char*, ...);
-## stub/stdlib.h
-#include <stddef.h>
-void *malloc(size_t); void free(void*); void abort(void); void *realloc(void*,size_t);
-## stub/string.h
-#include <stddef.h>
-void *memcpy(void*,const void*,size_t); void *memset(void*,int,size_t); int memcmp(const void*,const void*,size_t); size_t strlen(const char*); void *memmove(void*,const void*,size_t);

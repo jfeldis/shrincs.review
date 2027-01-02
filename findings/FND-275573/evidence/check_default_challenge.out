@@ -1,6 +1,0 @@
-public signet (no options) {'branch': 'default', 'challenge_equal_default': True, 'magic': '0a03cf40', 'spacing': 600, 'interval': 2016, 'dns_seeds': 2, 'fixed_seeds': 'chainparams_seed_signet', 'min_chain_work': '...1090e9dc1520', 'assumevalid': '00000002a5e0...f923 (321295)'}
--signetchallenge=<default> -signetblocktime=150 {'branch': 'custom', 'challenge_equal_default': True, 'magic': '0a03cf40', 'spacing': 150, 'interval': 8064, 'dns_seeds': 0, 'fixed_seeds': 'none', 'min_chain_work': '0', 'assumevalid': '0'}
-control: same challenge, -signetblocktime=600 {'branch': 'custom', 'challenge_equal_default': True, 'magic': '0a03cf40', 'spacing': 600, 'interval': 2016, 'dns_seeds': 0, 'fixed_seeds': 'none', 'min_chain_work': '0', 'assumevalid': '0'}
-control: -signetblocktime=150 without -signetchallenge -> -signetblocktime needs a custom signet: set -signetchallenge.
-first heights where the two schedules differ on whether nBits may change: [2016, 4032, 6048]
-heights where both may change (first 2): [8064, 16128]

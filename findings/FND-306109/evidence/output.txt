@@ -1,5 +1,0 @@
-Summary (verify.py over o.txt and of.txt)
-70/70 products correct
-fixed public e, 30 secret keys: cycles 988776..993102, spread 4326, 30 distinct; MULU part of the spread 4242
-fixed-time multiplier control: mul_var=0 everywhere, remaining spread 630
-full per-run lines: o.txt (documented MULU rule), of.txt (fixed-time multiplier)

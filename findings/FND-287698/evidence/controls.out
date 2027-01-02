@@ -1,5 +1,0 @@
-  mutation                                               TestFrameworkP521                  64 pinned vectors
-  pin, unchanged                                         2 run, 0 failed                    64 of 64
-  A  challenge >> 8 in verify AND sign (self-consistent) 2 run, 0 failed                    30 of 64
-  B  point_mul drops the scalar's top bit                2 run, 2 failed (test_curve,test_sign_verify) 30 of 64
-  C  generate_key's secret narrowed to 8 bits            2 run, 0 failed                    64 of 64

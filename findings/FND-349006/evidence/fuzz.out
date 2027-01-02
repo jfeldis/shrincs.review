@@ -1,4 +1,0 @@
-build+run exit 0
-fe.txt: 9 limbs of 58 bits: 100157 cases (267 of value 0 mod p, 95739 with limbs worth p or more); wrong: 0 []
-build+run exit 0
-fe-DUSE_FORCE_WIDEMUL_INT64.txt: 21 limbs of 25 bits: 100265 cases (267 of value 0 mod p, 95835 with limbs worth p or more); wrong: 0 []

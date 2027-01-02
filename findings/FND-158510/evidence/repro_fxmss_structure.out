@@ -1,4 +1,0 @@
-[1] D=0: anchors={(0, 0)}, keygen_some=True, Fxmss.sign(255,0)=True, Fxmss.pkFromSig(255,0)=False, uxmssLeafSelect(0,0)=None -> Shrincs.sign silently falls back to stateless
-[2] D=65, q=2^64: leaf=(65, 18446744073709551616) -> id=(190, 18446744073709551616), Fxmss.sign=True, Fxmss.pkFromSig=False (idx=2^64 >= 2^min(64,65))
-[3] D=256, q=0: leaf=(256, 0) -> toLeafId=(0, 0) (Nat 255-256=0) -> ofLeafId=(255, 0) not in bxmssAnchors(256) -> Fxmss.sign=False, Shrincs.sign returns (None, Some 1) (burns state_ctr 0->1)
-[4] TreeValid(255) anchor-count witness: |anchors| = 191*2^63 + 2^64 = 193*2^63 = 1780110803112971730944 (96.5 * 2^64 > 2^64), blocking shrincs_execution_fail_lt (L <= 2^64)

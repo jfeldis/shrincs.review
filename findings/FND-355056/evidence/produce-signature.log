@@ -1,2 +1,0 @@
-P2MR_BYTES=34 INNER_TYPE=10 OUTER_TYPE=7 BARE_RET=0 BARE_COMPLETE=0 BARE_WITNESS=0 BARE_STACK=0 WRAPPED_RET=0 WRAPPED_COMPLETE=0 WRAPPED_WITNESS=1 WRAPPED_STACK=1 WRAPPED_ITEM_BYTES=34 FAILURES=0
-PASS: inner ret is empty and subType is P2MR by source; bare stack is empty, P2WSH preserves exactly the 34-byte P2MR witness script, and both complete=false.

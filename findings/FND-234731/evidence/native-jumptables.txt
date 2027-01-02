@@ -1,6 +1,0 @@
-out/fastp-x86_64-unknown-linux-gnu.s 4p521: lines 1615, jump-table refs 0, indirect jmp/br 0
-out/fastp-x86_64-unknown-linux-gnu.s 4p384: lines 1331, jump-table refs 0, indirect jmp/br 0
-out/fastp-aarch64-unknown-linux-gnu.s 4p521: lines 1414, jump-table refs 0, indirect jmp/br 0
-out/fastp-aarch64-unknown-linux-gnu.s 4p384: lines 1342, jump-table refs 0, indirect jmp/br 0
-out/fastp-x86_64-unknown-linux-gnu.s:18
-out/fastp-aarch64-unknown-linux-gnu.s:0

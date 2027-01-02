@@ -1,8 +1,0 @@
- 682:	02d604b3          	mul	s1,a2,a3
- 6a0:	02d63433          	mulhu	s0,a2,a3
- 6ae:	02c58333          	mul	t1,a1,a2
- 6b2:	02d28733          	mul	a4,t0,a3
- 6c4:	02c5b633          	mulhu	a2,a1,a2
- 6e0:	02d2b6b3          	mulhu	a3,t0,a3
- 6e6:	02b287b3          	mul	a5,t0,a1
- 6f0:	02b2b5b3          	mulhu	a1,t0,a1

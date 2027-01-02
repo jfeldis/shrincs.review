@@ -1,7 +1,0 @@
-# Control round of gap.sh (the same driver with the pinned interpreter.cpp), split out of gap.out
-== control: interpreter.cpp sha256 e731fd7ea0ba5793
-  test_bitcoin (all suites): exit 0 No errors detected
-  feature_p2mr.py: exit 0 (Tests successful)
-  feature_tapscript_c2.py: exit 0 (Tests successful)
-  feature_p521_tapscript.py: exit 0 (Tests successful)
-restored: interpreter.cpp identical to the pin

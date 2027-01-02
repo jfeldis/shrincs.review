@@ -1,9 +1,0 @@
-# gcc (Debian 14.2.0-19) 14.2.0, x86-64; archive built with: make CFLAGS=-O3
-seckey_verify ret=1 key words: 8 of 8
-seckey_negate ret=1 key words: 8 of 8
-seckey_tweak_add ret=1 key words: 2 of 8
-
-# same driver against the archive built with the Makefile's default flags (-O2)
-seckey_verify ret=1 key words: 0 of 8
-seckey_negate ret=1 key words: 0 of 8
-seckey_tweak_add ret=1 key words: 0 of 8

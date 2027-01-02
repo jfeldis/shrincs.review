@@ -1,4 +1,0 @@
-pubnonce magic_survives True slot0_xy_zero True slot0_y_zero True slot0_is_inf_encoding False loader_arg_check_path True
-pubnonce offset0_magic_intact False offset0_magic_arg_check True
-aggnonce magic_survives True slot0_xy_zero True slot0_y_zero True slot0_is_inf_encoding False loader_arg_check_path True
-aggnonce offset0_magic_intact False offset0_magic_arg_check True

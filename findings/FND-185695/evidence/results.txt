@@ -1,7 +1,0 @@
-control (disjoint): y all zero: False secret all zero: False
-alias A: partial_sig at keypair offset 128, clears bytes 128..197
-  y all zero: True; secret half all zero: False; x zero bytes: 4
-alias B: partial_sig at keypair offset 0, clears bytes 0..69
-  y all zero: False; secret half all zero: True; x zero bytes: 4
-sizes: keypair 198 partial_sig 70 ; alias A end 198
-alias A zeroes the full y coordinate; pubkey_load y==0 test (p521_impl.h:266) is true, ARG_CHECK(0) at :267

@@ -1,3 +1,0 @@
-overlap at offset 0: slot=0x0000000000000000 ARG_CHECK(partial_sigs[0] != NULL)=fail
-  -> illegal_callback called; default callback aborts, returning callback returns 0
-disjoint control: slot=0x00007f0000000100 ARG_CHECK(partial_sigs[0] != NULL)=pass

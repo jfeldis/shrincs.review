@@ -1,8 +1,0 @@
-std sig len 138
-std curve, off-curve key -> false
-custom copy, off-curve key -> PANIC: crypto/elliptic: attempted operation on invalid point
-custom keygen err: <nil>
-custom sign err: <nil>
-custom copy, valid sig -> true
-Verify nil r -> PANIC: runtime error: invalid memory address or nil pointer dereference
-Verify nil s -> PANIC: runtime error: invalid memory address or nil pointer dereference

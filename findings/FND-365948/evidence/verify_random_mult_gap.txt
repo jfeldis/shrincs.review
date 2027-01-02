@@ -1,5 +1,0 @@
-SecP521R1Field.randomMult references in test Java: 0
-custom field test files: SecP128R1FieldTest.java, SecP256R1FieldTest.java, SecP384R1FieldTest.java
-controlled random calls: 2
-final output is nonzero: true
-The model uses 68 zero bytes first and 68 0x01 bytes second; no upstream Java was executed.

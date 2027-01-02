@@ -1,9 +1,0 @@
-Stateful  invalid pk.n (verify.csv only):  [0, 47, 49, 64, 304]
-Stateless invalid pk.n (verify.csv only):  [32, 49]
-Stateful  invalid pk.n (all 166 vectors):  [0, 47, 49, 64, 304, 65584]
-Stateless invalid pk.n (all 166 vectors):  [32, 49, 65584]
-[baseline] verify.csv: rc=0 (156 vectors pass); verify_long.csv: rc=0 (10 vectors pass); accepts_64B_sl_pk=False; accepts_304B_sl_pk=False
-[sl_accepts_64B_key] verify.csv: rc=0 (156 vectors pass); verify_long.csv: rc=0 (10 vectors pass); accepts_64B_sl_pk=True; accepts_304B_sl_pk=False
-[sl_uint8_pk_len_verify_csv_only] verify.csv: rc=0 (156 vectors pass); verify_long.csv: rc=1 (expected FALSE,stateless: 65536 bytes appended to the key); accepts_64B_sl_pk=False; accepts_304B_sl_pk=True
-[sf_accepts_64B_key_control] verify.csv: rc=1 (expected FALSE,stateful: 16 bytes appended to the key); verify_long.csv: rc=0 (10 vectors pass); accepts_64B_sl_pk=False; accepts_304B_sl_pk=False
-ALL ASSERTIONS PASSED.

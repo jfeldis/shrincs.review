@@ -1,6 +1,0 @@
-# python3 -I ude_e6500_model.py 300 (own model of the pinned algorithm, not a hardware run; asserts each inverse is correct)
-inputs 300 calls/inversion 22 secret-rB update_de_62 muls/inversion 1584
-slow-class (7c, rep 4) of those: min 828 max 1170 distinct 20
-their repeat-rate sum (cycles): min 4824 max 5508 distinct 20
-fraction of u,v,q,r entries in 31 signed bits, by call:
-0:0.25 1:0.29 2:0.30 3:0.29 4:0.30 5:0.30 6:0.27 7:0.28 8:0.28 9:0.28 10:0.29 11:0.30 12:0.28 13:0.28 14:0.28 15:0.28 16:0.29 17:0.48 18:0.74 19:0.75 20:0.75 21:0.75

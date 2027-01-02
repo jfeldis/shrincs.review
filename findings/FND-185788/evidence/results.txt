@@ -1,7 +1,0 @@
-secnonce at cache offset 0: clears cache bytes 0..316
-  magic after clear: 00000000; expected f4adbb52; match: False
-pubnonce at cache offset 0: clears cache bytes 0..267
-  magic after clear: 00000000; expected f4adbb52; match: False
-control (disjoint): magic f4adbb52 match: True pk.y nonzero: True
-cache size 398 ; secnonce clear covers bytes 0..316; pubnonce clear covers bytes 0..267
-keyagg_cache_load checks magic at keyagg_impl.h:33 through ARG_CHECK(0)
